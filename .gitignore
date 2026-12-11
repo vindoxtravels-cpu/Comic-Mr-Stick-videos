@@ -4,12 +4,6 @@ API's/
 *.env
 .env*
 
-# Third-party reference videos, and frames taken from them
-Reference_videos/
-_work/Video-*_sheet.jpg
-_work/f21415.jpg
-_work/f64876.jpg
-_work/f68989*.jpg
 
 # Junk
 .DS_Store
