@@ -1,0 +1,427 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "ARJUN",
+   "text": "Amma, I booked the flight.",
+   "words": [
+    [
+     0.0,
+     "Amma,"
+    ],
+    [
+     0.488,
+     "I"
+    ],
+    [
+     0.662,
+     "booked"
+    ],
+    [
+     0.917,
+     "the"
+    ],
+    [
+     1.033,
+     "flight."
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "AMMA",
+   "text": "Okay. Did the visa come?",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.685,
+     "Did"
+    ],
+    [
+     0.859,
+     "the"
+    ],
+    [
+     0.964,
+     "visa"
+    ],
+    [
+     1.254,
+     "come?"
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "ARJUN",
+   "text": "Not yet.",
+   "words": [
+    [
+     0.0,
+     "Not"
+    ],
+    [
+     0.255,
+     "yet."
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "AMMA",
+   "text": "Okay. Is the ticket refundable?",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.731,
+     "Is"
+    ],
+    [
+     0.94,
+     "the"
+    ],
+    [
+     1.045,
+     "ticket"
+    ],
+    [
+     1.347,
+     "refundable?"
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "ARJUN",
+   "text": "It has a learning experience policy.",
+   "words": [
+    [
+     0.0,
+     "It"
+    ],
+    [
+     0.186,
+     "has"
+    ],
+    [
+     0.36,
+     "a"
+    ],
+    [
+     0.464,
+     "learning"
+    ],
+    [
+     0.882,
+     "experience"
+    ],
+    [
+     1.486,
+     "policy."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "AMMA",
+   "text": "Okay. How much was it?",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.731,
+     "How"
+    ],
+    [
+     0.906,
+     "much"
+    ],
+    [
+     1.091,
+     "was"
+    ],
+    [
+     1.289,
+     "it?"
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "ARJUN",
+   "text": "Let's not discuss numbers.",
+   "words": [
+    [
+     0.0,
+     "Let's"
+    ],
+    [
+     0.267,
+     "not"
+    ],
+    [
+     0.441,
+     "discuss"
+    ],
+    [
+     0.824,
+     "numbers."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "AMMA",
+   "text": "Okay. And if the visa is refused?",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.755,
+     "And"
+    ],
+    [
+     0.952,
+     "if"
+    ],
+    [
+     1.057,
+     "the"
+    ],
+    [
+     1.161,
+     "visa"
+    ],
+    [
+     1.474,
+     "is"
+    ],
+    [
+     1.614,
+     "refused?"
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "ARJUN",
+   "text": "Then the ticket also goes on a journey.",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.255,
+     "the"
+    ],
+    [
+     0.372,
+     "ticket"
+    ],
+    [
+     0.697,
+     "also"
+    ],
+    [
+     1.08,
+     "goes"
+    ],
+    [
+     1.312,
+     "on"
+    ],
+    [
+     1.416,
+     "a"
+    ],
+    [
+     1.498,
+     "journey."
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "AMMA",
+   "text": "Okay.",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "AMMA",
+   "text": "Arjun, what is your Plan B?",
+   "words": [
+    [
+     0.0,
+     "Arjun,"
+    ],
+    [
+     0.708,
+     "what"
+    ],
+    [
+     0.929,
+     "is"
+    ],
+    [
+     1.033,
+     "your"
+    ],
+    [
+     1.184,
+     "Plan"
+    ],
+    [
+     1.486,
+     "B?"
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "ARJUN",
+   "text": "Amma... V Visas checks the steps first. Then we book.",
+   "words": [
+    [
+     0.0,
+     "Amma..."
+    ],
+    [
+     1.149,
+     "V"
+    ],
+    [
+     1.382,
+     "Visas"
+    ],
+    [
+     1.718,
+     "checks"
+    ],
+    [
+     1.95,
+     "the"
+    ],
+    [
+     2.055,
+     "steps"
+    ],
+    [
+     2.368,
+     "first."
+    ],
+    [
+     2.868,
+     "Then"
+    ],
+    [
+     3.042,
+     "we"
+    ],
+    [
+     3.17,
+     "book."
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "AMMA",
+   "text": "Okay. Good. Book after the visa.",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.778,
+     "Good."
+    ],
+    [
+     1.207,
+     "Book"
+    ],
+    [
+     1.474,
+     "after"
+    ],
+    [
+     1.73,
+     "the"
+    ],
+    [
+     1.834,
+     "visa."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "ARJUN",
+   "text": "Ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.4,
+     "ha"
+    ],
+    [
+     0.8,
+     "ha"
+    ],
+    [
+     1.04,
+     "ha"
+    ],
+    [
+     1.253,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "AMMA",
+   "text": "Hahaha! Ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hahaha!"
+    ],
+    [
+     1.04,
+     "Ha"
+    ],
+    [
+     1.36,
+     "ha"
+    ],
+    [
+     1.6,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

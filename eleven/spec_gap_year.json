@@ -1,0 +1,86 @@
+{
+ "slug": "gap_year",
+ "title": "Gap Year",
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "voices": {
+  "ARJUN": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "speed": 1.05
+   }
+  },
+  "AMMA": {
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.4,
+    "speed": 0.98
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "ARJUN",
+   "text": "Amma, I want a gap year before my visa."
+  },
+  {
+   "who": "AMMA",
+   "text": "Gap year? Doing what?"
+  },
+  {
+   "who": "ARJUN",
+   "text": "Nothing. Very productive nothing."
+  },
+  {
+   "who": "AMMA",
+   "text": "The embassy will ask what you did in that year."
+  },
+  {
+   "who": "ARJUN",
+   "text": "I will say I was... resting."
+  },
+  {
+   "who": "AMMA",
+   "text": "Resting is not a document."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Then I will bring a photo of me resting."
+  },
+  {
+   "who": "AMMA",
+   "text": "Arjun. Read the official rules on study gaps."
+  },
+  {
+   "who": "ARJUN",
+   "text": "A gap is also a rule?"
+  },
+  {
+   "who": "AMMA",
+   "text": "Everything is a rule. Even your sleep."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Then I will sleep according to the checklist."
+  },
+  {
+   "who": "AMMA",
+   "text": "Good. The checklist says, explain every gap honestly."
+  }
+ ],
+ "laughs": [
+  [
+   "ARJUN",
+   "Ha ha ha ha ha ha!"
+  ],
+  [
+   "AMMA",
+   "Hahaha! Ha ha ha!"
+  ]
+ ]
+}

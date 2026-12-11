@@ -1,0 +1,87 @@
+{
+ "slug": "protest_zone",
+ "title": "Protest Zone",
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "voices": {
+  "ARJUN": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "speed": 1.05
+   }
+  },
+  "PRIYA": {
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.8,
+    "style": 0.6,
+    "speed": 1.1
+   }
+  },
+  "POLICE": {
+   "id": "onwK4e9ZLuTAKqWW03F9",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.96
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "ARJUN",
+   "text": "Give me a visa slot! Give me a visa slot!"
+  },
+  {
+   "who": "PRIYA",
+   "text": "Ravi, this is Vidhan Soudha. Nobody here gives visa slots."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Then where do I get one?"
+  },
+  {
+   "who": "POLICE",
+   "text": "Sir, this is a protest zone. The visa office is somewhere else."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Then I'll protest at the visa office!"
+  },
+  {
+   "who": "PRIYA",
+   "text": "Ravi, book the slot online first."
+  },
+  {
+   "who": "POLICE",
+   "text": "Sit calmly and bring your originals."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Is that all?"
+  },
+  {
+   "who": "POLICE",
+   "text": "And stop shouting. Officers hear that in every queue."
+  },
+  {
+   "who": "PRIYA",
+   "text": "Get your slot on the official portal, then check your papers with vvisa dot in."
+  }
+ ],
+ "laughs": [
+  [
+   "ARJUN",
+   "Ha ha ha ha ha!"
+  ],
+  [
+   "POLICE",
+   "Hehehe! Ha ha!"
+  ]
+ ]
+}

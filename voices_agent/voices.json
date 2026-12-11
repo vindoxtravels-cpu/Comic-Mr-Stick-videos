@@ -1,0 +1,638 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "AGENT",
+   "text": "Your Honour, I guarantee I am innocent.",
+   "words": [
+    [
+     0.095458,
+     "Your"
+    ],
+    [
+     0.334083,
+     "Honour"
+    ],
+    [
+     0.788625,
+     "I"
+    ],
+    [
+     0.868166,
+     "guarantee"
+    ],
+    [
+     1.413625,
+     "I"
+    ],
+    [
+     1.561375,
+     "am"
+    ],
+    [
+     1.697708,
+     "innocent"
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "JUDGE",
+   "text": "Nobody can guarantee that. Red shirt, your complaint?",
+   "words": [
+    [
+     0.1,
+     "Nobody"
+    ],
+    [
+     0.629875,
+     "can"
+    ],
+    [
+     0.820125,
+     "guarantee"
+    ],
+    [
+     1.431541,
+     "that"
+    ],
+    [
+     2.79675,
+     "Red"
+    ],
+    [
+     3.095666,
+     "shirt"
+    ],
+    [
+     3.73425,
+     "your"
+    ],
+    [
+     3.870125,
+     "complaint"
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "RED",
+   "text": "He guaranteed my visa. Hundred percent.",
+   "words": [
+    [
+     0.098083,
+     "He"
+    ],
+    [
+     0.266333,
+     "guaranteed"
+    ],
+    [
+     0.867291,
+     "my"
+    ],
+    [
+     1.13175,
+     "visa"
+    ],
+    [
+     2.427875,
+     "Hundred"
+    ],
+    [
+     2.8005,
+     "percent"
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "AGENT",
+   "text": "And I stand by it. Hundred percent of the fee was non refundable.",
+   "words": [
+    [
+     0.095458,
+     "And"
+    ],
+    [
+     0.254541,
+     "I"
+    ],
+    [
+     0.345458,
+     "stand"
+    ],
+    [
+     0.731833,
+     "by"
+    ],
+    [
+     0.913625,
+     "it"
+    ],
+    [
+     1.863625,
+     "Hundred"
+    ],
+    [
+     2.25,
+     "percent"
+    ],
+    [
+     2.613625,
+     "of"
+    ],
+    [
+     2.704541,
+     "the"
+    ],
+    [
+     2.818166,
+     "fee"
+    ],
+    [
+     3.045458,
+     "was"
+    ],
+    [
+     3.238625,
+     "non"
+    ],
+    [
+     3.488625,
+     "refundable"
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "JUDGE",
+   "text": "Blue shirt?",
+   "words": [
+    [
+     0.1,
+     "Blue"
+    ],
+    [
+     0.426083,
+     "shirt"
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "BLUE",
+   "text": "He said the embassy officer is his uncle.",
+   "words": [
+    [
+     0.106125,
+     "He"
+    ],
+    [
+     0.165083,
+     "said"
+    ],
+    [
+     0.389166,
+     "the"
+    ],
+    [
+     0.471708,
+     "embassy"
+    ],
+    [
+     0.908,
+     "officer"
+    ],
+    [
+     1.426875,
+     "is"
+    ],
+    [
+     1.521208,
+     "his"
+    ],
+    [
+     1.674541,
+     "uncle"
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "JUDGE",
+   "text": "Which embassy?",
+   "words": [
+    [
+     0.1,
+     "Which"
+    ],
+    [
+     0.4125,
+     "embassy"
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "AGENT",
+   "text": "All of them. He is a very busy uncle.",
+   "words": [
+    [
+     0.095458,
+     "All"
+    ],
+    [
+     0.390916,
+     "of"
+    ],
+    [
+     0.515916,
+     "them"
+    ],
+    [
+     1.602291,
+     "He"
+    ],
+    [
+     1.795458,
+     "is"
+    ],
+    [
+     1.931833,
+     "a"
+    ],
+    [
+     2.011375,
+     "very"
+    ],
+    [
+     2.318166,
+     "busy"
+    ],
+    [
+     2.659083,
+     "uncle"
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "YELLOW",
+   "text": "He said results in two days. It has been two years.",
+   "words": [
+    [
+     0.1,
+     "He"
+    ],
+    [
+     0.352416,
+     "said"
+    ],
+    [
+     0.700958,
+     "results"
+    ],
+    [
+     1.18175,
+     "in"
+    ],
+    [
+     1.325958,
+     "two"
+    ],
+    [
+     1.542291,
+     "days"
+    ],
+    [
+     2.826458,
+     "It"
+    ],
+    [
+     3.03075,
+     "has"
+    ],
+    [
+     3.259125,
+     "been"
+    ],
+    [
+     3.4995,
+     "two"
+    ],
+    [
+     3.751916,
+     "years"
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "AGENT",
+   "text": "I never said which two days.",
+   "words": [
+    [
+     0.095458,
+     "I"
+    ],
+    [
+     0.231833,
+     "never"
+    ],
+    [
+     0.515916,
+     "said"
+    ],
+    [
+     0.743166,
+     "which"
+    ],
+    [
+     0.959083,
+     "two"
+    ],
+    [
+     1.095458,
+     "days"
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "JUDGE",
+   "text": "Mister Sharma. Any official proof?",
+   "words": [
+    [
+     0.1,
+     "Mister"
+    ],
+    [
+     0.548375,
+     "Sharma"
+    ],
+    [
+     2.088041,
+     "Any"
+    ],
+    [
+     2.359791,
+     "official"
+    ],
+    [
+     2.794583,
+     "proof"
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "AGENT",
+   "text": "I have this badge.",
+   "words": [
+    [
+     0.095458,
+     "I"
+    ],
+    [
+     0.265916,
+     "have"
+    ],
+    [
+     0.481833,
+     "this"
+    ],
+    [
+     0.663625,
+     "badge"
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "JUDGE",
+   "text": "It says guarantee. In marker.",
+   "words": [
+    [
+     0.1,
+     "It"
+    ],
+    [
+     0.330958,
+     "says"
+    ],
+    [
+     0.602708,
+     "guarantee"
+    ],
+    [
+     2.414125,
+     "In"
+    ],
+    [
+     2.631541,
+     "marker"
+    ]
+   ]
+  },
+  {
+   "file": "line_13.mp3",
+   "who": "AGENT",
+   "text": "Permanent marker.",
+   "words": [
+    [
+     0.095458,
+     "Permanent"
+    ],
+    [
+     0.652291,
+     "marker"
+    ]
+   ]
+  },
+  {
+   "file": "line_14.mp3",
+   "who": "JUDGE",
+   "text": "Sentence. Thirty years. Of reading the official website.",
+   "words": [
+    [
+     0.1,
+     "Sentence"
+    ],
+    [
+     1.88425,
+     "Thirty"
+    ],
+    [
+     2.359791,
+     "years"
+    ],
+    [
+     3.922291,
+     "Of"
+    ],
+    [
+     4.166833,
+     "reading"
+    ],
+    [
+     4.547291,
+     "the"
+    ],
+    [
+     4.69675,
+     "official"
+    ],
+    [
+     5.185875,
+     "website"
+    ]
+   ]
+  },
+  {
+   "file": "line_15.mp3",
+   "who": "AGENT",
+   "text": "Your Honour, that website says nothing is guaranteed!",
+   "words": [
+    [
+     0.095458,
+     "Your"
+    ],
+    [
+     0.345458,
+     "Honour"
+    ],
+    [
+     0.788625,
+     "that"
+    ],
+    [
+     0.970458,
+     "website"
+    ],
+    [
+     1.390916,
+     "says"
+    ],
+    [
+     1.629541,
+     "nothing"
+    ],
+    [
+     1.959083,
+     "is"
+    ],
+    [
+     2.072708,
+     "guaranteed"
+    ]
+   ]
+  },
+  {
+   "file": "line_16.mp3",
+   "who": "JUDGE",
+   "text": "Exactly.",
+   "words": [
+    [
+     0.1,
+     "Exactly"
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "RED",
+   "text": "Ha ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.098083,
+     "Ha"
+    ],
+    [
+     0.314416,
+     "ha"
+    ],
+    [
+     0.494708,
+     "ha"
+    ],
+    [
+     0.687,
+     "ha"
+    ],
+    [
+     0.879333,
+     "ha"
+    ],
+    [
+     1.059625,
+     "ha"
+    ],
+    [
+     1.227875,
+     "ha"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "BLUE",
+   "text": "Hahaha! Ha ha ha ha!",
+   "words": [
+    [
+     0.106125,
+     "Hahaha"
+    ],
+    [
+     0.849041,
+     "Ha"
+    ],
+    [
+     0.955208,
+     "ha"
+    ],
+    [
+     1.073125,
+     "ha"
+    ],
+    [
+     1.214625,
+     "ha"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_2.mp3",
+   "who": "YELLOW",
+   "text": "Ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.1,
+     "Ha"
+    ],
+    [
+     0.388458,
+     "ha"
+    ],
+    [
+     0.58075,
+     "ha"
+    ],
+    [
+     0.761041,
+     "ha"
+    ],
+    [
+     0.941333,
+     "ha"
+    ],
+    [
+     1.109625,
+     "ha"
+    ]
+   ]
+  }
+ ]
+}

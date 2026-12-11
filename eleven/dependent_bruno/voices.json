@@ -1,0 +1,471 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "AGENT",
+   "text": "Dependents are welcome. Add everyone.",
+   "words": [
+    [
+     0.0,
+     "Dependents"
+    ],
+    [
+     0.627,
+     "are"
+    ],
+    [
+     0.778,
+     "welcome."
+    ],
+    [
+     1.533,
+     "Add"
+    ],
+    [
+     1.858,
+     "everyone."
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "ARJUN",
+   "text": "Everyone? Even Bruno?",
+   "words": [
+    [
+     0.0,
+     "Everyone?"
+    ],
+    [
+     0.627,
+     "Even"
+    ],
+    [
+     0.894,
+     "Bruno?"
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "AGENT",
+   "text": "Who is Bruno?",
+   "words": [
+    [
+     0.0,
+     "Who"
+    ],
+    [
+     0.36,
+     "is"
+    ],
+    [
+     0.615,
+     "Bruno?"
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "ARJUN",
+   "text": "Our dog. He is very dependent on me.",
+   "words": [
+    [
+     0.0,
+     "Our"
+    ],
+    [
+     0.255,
+     "dog."
+    ],
+    [
+     0.824,
+     "He"
+    ],
+    [
+     0.987,
+     "is"
+    ],
+    [
+     1.138,
+     "very"
+    ],
+    [
+     1.428,
+     "dependent"
+    ],
+    [
+     1.939,
+     "on"
+    ],
+    [
+     2.078,
+     "me."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "AMMA",
+   "text": "Arjun, the dog is not a dependent.",
+   "words": [
+    [
+     0.0,
+     "Arjun,"
+    ],
+    [
+     0.778,
+     "the"
+    ],
+    [
+     0.94,
+     "dog"
+    ],
+    [
+     1.242,
+     "is"
+    ],
+    [
+     1.382,
+     "not"
+    ],
+    [
+     1.579,
+     "a"
+    ],
+    [
+     1.649,
+     "dependent."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "AGENT",
+   "text": "Every dog is a dependent in spirit.",
+   "words": [
+    [
+     0.0,
+     "Every"
+    ],
+    [
+     0.325,
+     "dog"
+    ],
+    [
+     0.615,
+     "is"
+    ],
+    [
+     0.743,
+     "a"
+    ],
+    [
+     0.836,
+     "dependent"
+    ],
+    [
+     1.382,
+     "in"
+    ],
+    [
+     1.567,
+     "spirit."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "AMMA",
+   "text": "The embassy list has people. Not dogs.",
+   "words": [
+    [
+     0.0,
+     "The"
+    ],
+    [
+     0.197,
+     "embassy"
+    ],
+    [
+     0.569,
+     "list"
+    ],
+    [
+     0.801,
+     "has"
+    ],
+    [
+     1.022,
+     "people."
+    ],
+    [
+     1.672,
+     "Not"
+    ],
+    [
+     1.916,
+     "dogs."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "ARJUN",
+   "text": "Then I will put Bruno in the cover letter.",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.267,
+     "I"
+    ],
+    [
+     0.383,
+     "will"
+    ],
+    [
+     0.58,
+     "put"
+    ],
+    [
+     0.801,
+     "Bruno"
+    ],
+    [
+     1.219,
+     "in"
+    ],
+    [
+     1.312,
+     "the"
+    ],
+    [
+     1.416,
+     "cover"
+    ],
+    [
+     1.718,
+     "letter."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "AGENT",
+   "text": "Bruno writes a very strong cover letter.",
+   "words": [
+    [
+     0.0,
+     "Bruno"
+    ],
+    [
+     0.569,
+     "writes"
+    ],
+    [
+     0.894,
+     "a"
+    ],
+    [
+     0.975,
+     "very"
+    ],
+    [
+     1.312,
+     "strong"
+    ],
+    [
+     1.8,
+     "cover"
+    ],
+    [
+     2.183,
+     "letter."
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "AMMA",
+   "text": "Read the official list of dependents. Only that.",
+   "words": [
+    [
+     0.0,
+     "Read"
+    ],
+    [
+     0.313,
+     "the"
+    ],
+    [
+     0.43,
+     "official"
+    ],
+    [
+     0.813,
+     "list"
+    ],
+    [
+     1.057,
+     "of"
+    ],
+    [
+     1.161,
+     "dependents."
+    ],
+    [
+     1.974,
+     "Only"
+    ],
+    [
+     2.264,
+     "that."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "ARJUN",
+   "text": "Okay. Bruno will wait outside.",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.464,
+     "Bruno"
+    ],
+    [
+     0.755,
+     "will"
+    ],
+    [
+     0.906,
+     "wait"
+    ],
+    [
+     1.08,
+     "outside."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "AMMA",
+   "text": "Good. Bruno and the official list, separately.",
+   "words": [
+    [
+     0.0,
+     "Good."
+    ],
+    [
+     0.987,
+     "Bruno"
+    ],
+    [
+     1.428,
+     "and"
+    ],
+    [
+     1.544,
+     "the"
+    ],
+    [
+     1.649,
+     "official"
+    ],
+    [
+     2.009,
+     "list,"
+    ],
+    [
+     2.368,
+     "separately."
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "AGENT",
+   "text": "Sign here. And one for Bruno.",
+   "words": [
+    [
+     0.0,
+     "Sign"
+    ],
+    [
+     0.406,
+     "here."
+    ],
+    [
+     0.882,
+     "And"
+    ],
+    [
+     1.138,
+     "one"
+    ],
+    [
+     1.44,
+     "for"
+    ],
+    [
+     1.614,
+     "Bruno."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "AGENT",
+   "text": "Hehehe! Ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hehehe!"
+    ],
+    [
+     1.093,
+     "Ha"
+    ],
+    [
+     1.547,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "ARJUN",
+   "text": "Ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.347,
+     "ha"
+    ],
+    [
+     0.64,
+     "ha"
+    ],
+    [
+     0.88,
+     "ha"
+    ],
+    [
+     1.253,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,611 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "OFFICER",
+   "text": "Good morning. How are you?",
+   "words": [
+    [
+     0.0,
+     "Good"
+    ],
+    [
+     0.267,
+     "morning."
+    ],
+    [
+     0.894,
+     "How"
+    ],
+    [
+     1.115,
+     "are"
+    ],
+    [
+     1.312,
+     "you?"
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "ARJUN",
+   "text": "Since childhood, I dreamed of studying in your esteemed country.",
+   "words": [
+    [
+     0.0,
+     "Since"
+    ],
+    [
+     0.36,
+     "childhood,"
+    ],
+    [
+     0.952,
+     "I"
+    ],
+    [
+     1.115,
+     "dreamed"
+    ],
+    [
+     1.463,
+     "of"
+    ],
+    [
+     1.602,
+     "studying"
+    ],
+    [
+     2.078,
+     "in"
+    ],
+    [
+     2.183,
+     "your"
+    ],
+    [
+     2.368,
+     "esteemed"
+    ],
+    [
+     2.949,
+     "country."
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "OFFICER",
+   "text": "I asked how you are.",
+   "words": [
+    [
+     0.0,
+     "I"
+    ],
+    [
+     0.221,
+     "asked"
+    ],
+    [
+     0.801,
+     "how"
+    ],
+    [
+     1.057,
+     "you"
+    ],
+    [
+     1.289,
+     "are."
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "ARJUN",
+   "text": "I am fine, sir. Since childhood, I dreamed of studying in your esteemed country.",
+   "words": [
+    [
+     0.0,
+     "I"
+    ],
+    [
+     0.163,
+     "am"
+    ],
+    [
+     0.313,
+     "fine,"
+    ],
+    [
+     0.639,
+     "sir."
+    ],
+    [
+     1.73,
+     "Since"
+    ],
+    [
+     2.043,
+     "childhood,"
+    ],
+    [
+     2.543,
+     "I"
+    ],
+    [
+     2.635,
+     "dreamed"
+    ],
+    [
+     2.902,
+     "of"
+    ],
+    [
+     3.019,
+     "studying"
+    ],
+    [
+     3.471,
+     "in"
+    ],
+    [
+     3.553,
+     "your"
+    ],
+    [
+     3.715,
+     "esteemed"
+    ],
+    [
+     4.18,
+     "country."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "OFFICER",
+   "text": "Which course have you chosen?",
+   "words": [
+    [
+     0.0,
+     "Which"
+    ],
+    [
+     0.29,
+     "course"
+    ],
+    [
+     0.604,
+     "have"
+    ],
+    [
+     0.766,
+     "you"
+    ],
+    [
+     0.906,
+     "chosen?"
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "ARJUN",
+   "text": "Since childhood... I dreamed of studying...",
+   "words": [
+    [
+     0.0,
+     "Since"
+    ],
+    [
+     0.372,
+     "childhood..."
+    ],
+    [
+     1.219,
+     "I"
+    ],
+    [
+     1.382,
+     "dreamed"
+    ],
+    [
+     1.776,
+     "of"
+    ],
+    [
+     1.892,
+     "studying..."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "OFFICER",
+   "text": "That is not a course.",
+   "words": [
+    [
+     0.0,
+     "That"
+    ],
+    [
+     0.267,
+     "is"
+    ],
+    [
+     0.406,
+     "not"
+    ],
+    [
+     0.58,
+     "a"
+    ],
+    [
+     0.673,
+     "course."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "ARJUN",
+   "text": "Sir, it is the only answer I memorised.",
+   "words": [
+    [
+     0.0,
+     "Sir,"
+    ],
+    [
+     0.406,
+     "it"
+    ],
+    [
+     0.557,
+     "is"
+    ],
+    [
+     0.662,
+     "the"
+    ],
+    [
+     0.778,
+     "only"
+    ],
+    [
+     0.987,
+     "answer"
+    ],
+    [
+     1.277,
+     "I"
+    ],
+    [
+     1.393,
+     "memorised."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "OFFICER",
+   "text": "Who is sponsoring you?",
+   "words": [
+    [
+     0.0,
+     "Who"
+    ],
+    [
+     0.279,
+     "is"
+    ],
+    [
+     0.418,
+     "sponsoring"
+    ],
+    [
+     1.08,
+     "you?"
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "ARJUN",
+   "text": "Since childhood...",
+   "words": [
+    [
+     0.0,
+     "Since"
+    ],
+    [
+     0.348,
+     "childhood..."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "OFFICER",
+   "text": "Arjun. Take a breath.",
+   "words": [
+    [
+     0.0,
+     "Arjun."
+    ],
+    [
+     0.998,
+     "Take"
+    ],
+    [
+     1.277,
+     "a"
+    ],
+    [
+     1.335,
+     "breath."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "ARJUN",
+   "text": "Yes, sir. Since childhood, I have been breathing.",
+   "words": [
+    [
+     0.0,
+     "Yes,"
+    ],
+    [
+     0.29,
+     "sir."
+    ],
+    [
+     1.196,
+     "Since"
+    ],
+    [
+     1.486,
+     "childhood,"
+    ],
+    [
+     1.974,
+     "I"
+    ],
+    [
+     2.067,
+     "have"
+    ],
+    [
+     2.252,
+     "been"
+    ],
+    [
+     2.426,
+     "breathing."
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "OFFICER",
+   "text": "Good. Now, in your own words. Why this course?",
+   "words": [
+    [
+     0.0,
+     "Good."
+    ],
+    [
+     0.929,
+     "Now,"
+    ],
+    [
+     1.591,
+     "in"
+    ],
+    [
+     1.753,
+     "your"
+    ],
+    [
+     1.927,
+     "own"
+    ],
+    [
+     2.09,
+     "words."
+    ],
+    [
+     2.984,
+     "Why"
+    ],
+    [
+     3.286,
+     "this"
+    ],
+    [
+     3.506,
+     "course?"
+    ]
+   ]
+  },
+  {
+   "file": "line_13.mp3",
+   "who": "ARJUN",
+   "text": "Sir... honestly... I just like computers.",
+   "words": [
+    [
+     0.0,
+     "Sir..."
+    ],
+    [
+     0.522,
+     "honestly..."
+    ],
+    [
+     1.405,
+     "I"
+    ],
+    [
+     1.556,
+     "just"
+    ],
+    [
+     1.718,
+     "like"
+    ],
+    [
+     1.904,
+     "computers."
+    ]
+   ]
+  },
+  {
+   "file": "line_14.mp3",
+   "who": "OFFICER",
+   "text": "That was the best answer so far.",
+   "words": [
+    [
+     0.0,
+     "That"
+    ],
+    [
+     0.708,
+     "was"
+    ],
+    [
+     0.929,
+     "the"
+    ],
+    [
+     1.045,
+     "best"
+    ],
+    [
+     1.335,
+     "answer"
+    ],
+    [
+     1.695,
+     "so"
+    ],
+    [
+     1.962,
+     "far."
+    ]
+   ]
+  },
+  {
+   "file": "line_15.mp3",
+   "who": "ARJUN",
+   "text": "Sir, I did not memorise that one.",
+   "words": [
+    [
+     0.0,
+     "Sir,"
+    ],
+    [
+     0.383,
+     "I"
+    ],
+    [
+     0.511,
+     "did"
+    ],
+    [
+     0.639,
+     "not"
+    ],
+    [
+     0.778,
+     "memorise"
+    ],
+    [
+     1.161,
+     "that"
+    ],
+    [
+     1.358,
+     "one."
+    ]
+   ]
+  },
+  {
+   "file": "line_16.mp3",
+   "who": "OFFICER",
+   "text": "I know. Next.",
+   "words": [
+    [
+     0.0,
+     "I"
+    ],
+    [
+     0.197,
+     "know."
+    ],
+    [
+     0.871,
+     "Next."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "ARJUN",
+   "text": "Ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.213,
+     "ha"
+    ],
+    [
+     0.533,
+     "ha"
+    ],
+    [
+     0.693,
+     "ha"
+    ],
+    [
+     0.853,
+     "ha"
+    ],
+    [
+     1.013,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "OFFICER",
+   "text": "Hahaha! Ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hahaha!"
+    ],
+    [
+     1.013,
+     "Ha"
+    ],
+    [
+     1.2,
+     "ha"
+    ],
+    [
+     1.467,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

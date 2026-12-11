@@ -1,0 +1,547 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "APPA",
+   "text": "Sir, my son's visa was rejected. Refund, please.",
+   "words": [
+    [
+     0.0,
+     "Sir,"
+    ],
+    [
+     0.325,
+     "my"
+    ],
+    [
+     0.488,
+     "son's"
+    ],
+    [
+     0.755,
+     "visa"
+    ],
+    [
+     1.08,
+     "was"
+    ],
+    [
+     1.277,
+     "rejected."
+    ],
+    [
+     2.136,
+     "Refund,"
+    ],
+    [
+     2.554,
+     "please."
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "OFFICER",
+   "text": "Refund? Our policy is very clear.",
+   "words": [
+    [
+     0.0,
+     "Refund?"
+    ],
+    [
+     1.045,
+     "Our"
+    ],
+    [
+     1.324,
+     "policy"
+    ],
+    [
+     1.904,
+     "is"
+    ],
+    [
+     2.09,
+     "very"
+    ],
+    [
+     2.485,
+     "clear."
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "APPA",
+   "text": "Show me.",
+   "words": [
+    [
+     0.0,
+     "Show"
+    ],
+    [
+     0.337,
+     "me."
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "OFFICER",
+   "text": "Page nine, point forty two. In small letters.",
+   "words": [
+    [
+     0.0,
+     "Page"
+    ],
+    [
+     0.418,
+     "nine,"
+    ],
+    [
+     0.848,
+     "point"
+    ],
+    [
+     1.184,
+     "forty"
+    ],
+    [
+     1.533,
+     "two."
+    ],
+    [
+     2.241,
+     "In"
+    ],
+    [
+     2.438,
+     "small"
+    ],
+    [
+     2.763,
+     "letters."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "APPA",
+   "text": "I see only an ant.",
+   "words": [
+    [
+     0.0,
+     "I"
+    ],
+    [
+     0.186,
+     "see"
+    ],
+    [
+     0.395,
+     "only"
+    ],
+    [
+     0.662,
+     "an"
+    ],
+    [
+     0.789,
+     "ant."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "OFFICER",
+   "text": "Yes. The ant is the policy.",
+   "words": [
+    [
+     0.0,
+     "Yes."
+    ],
+    [
+     0.697,
+     "The"
+    ],
+    [
+     0.894,
+     "ant"
+    ],
+    [
+     1.196,
+     "is"
+    ],
+    [
+     1.498,
+     "the"
+    ],
+    [
+     1.625,
+     "policy."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "ARJUN",
+   "text": "Sir, it says non refundable.",
+   "words": [
+    [
+     0.0,
+     "Sir,"
+    ],
+    [
+     0.255,
+     "it"
+    ],
+    [
+     0.348,
+     "says"
+    ],
+    [
+     0.58,
+     "non"
+    ],
+    [
+     0.836,
+     "refundable."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "OFFICER",
+   "text": "Non refundable. It is a technical term.",
+   "words": [
+    [
+     0.0,
+     "Non"
+    ],
+    [
+     0.302,
+     "refundable."
+    ],
+    [
+     1.37,
+     "It"
+    ],
+    [
+     1.544,
+     "is"
+    ],
+    [
+     1.672,
+     "a"
+    ],
+    [
+     1.765,
+     "technical"
+    ],
+    [
+     2.264,
+     "term."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "APPA",
+   "text": "And the guarantee badge?",
+   "words": [
+    [
+     0.0,
+     "And"
+    ],
+    [
+     0.255,
+     "the"
+    ],
+    [
+     0.372,
+     "guarantee"
+    ],
+    [
+     0.813,
+     "badge?"
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "OFFICER",
+   "text": "Guarantee of effort. We tried very hard. Mentally.",
+   "words": [
+    [
+     0.0,
+     "Guarantee"
+    ],
+    [
+     0.627,
+     "of"
+    ],
+    [
+     0.755,
+     "effort."
+    ],
+    [
+     1.219,
+     "We"
+    ],
+    [
+     1.405,
+     "tried"
+    ],
+    [
+     1.8,
+     "very"
+    ],
+    [
+     2.159,
+     "hard."
+    ],
+    [
+     2.961,
+     "Mentally."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "APPA",
+   "text": "Then I also paid. Mentally.",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.255,
+     "I"
+    ],
+    [
+     0.36,
+     "also"
+    ],
+    [
+     0.685,
+     "paid."
+    ],
+    [
+     1.126,
+     "Mentally."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "OFFICER",
+   "text": "...Tea?",
+   "words": [
+    [
+     0.0,
+     "...Tea?"
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "APPA",
+   "text": "No tea. Next time we read the official website.",
+   "words": [
+    [
+     0.0,
+     "No"
+    ],
+    [
+     0.267,
+     "tea."
+    ],
+    [
+     0.824,
+     "Next"
+    ],
+    [
+     1.091,
+     "time"
+    ],
+    [
+     1.347,
+     "we"
+    ],
+    [
+     1.509,
+     "read"
+    ],
+    [
+     1.765,
+     "the"
+    ],
+    [
+     1.904,
+     "official"
+    ],
+    [
+     2.322,
+     "website."
+    ]
+   ]
+  },
+  {
+   "file": "line_13.mp3",
+   "who": "ARJUN",
+   "text": "Appa, that was my idea.",
+   "words": [
+    [
+     0.0,
+     "Appa,"
+    ],
+    [
+     0.43,
+     "that"
+    ],
+    [
+     0.604,
+     "was"
+    ],
+    [
+     0.778,
+     "my"
+    ],
+    [
+     0.964,
+     "idea."
+    ]
+   ]
+  },
+  {
+   "file": "line_14.mp3",
+   "who": "APPA",
+   "text": "Then why did we come here?",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.279,
+     "why"
+    ],
+    [
+     0.511,
+     "did"
+    ],
+    [
+     0.685,
+     "we"
+    ],
+    [
+     0.824,
+     "come"
+    ],
+    [
+     1.08,
+     "here?"
+    ]
+   ]
+  },
+  {
+   "file": "line_15.mp3",
+   "who": "ARJUN",
+   "text": "Tea.",
+   "words": [
+    [
+     0.0,
+     "Tea."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "ARJUN",
+   "text": "Ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.32,
+     "ha"
+    ],
+    [
+     0.587,
+     "ha"
+    ],
+    [
+     0.853,
+     "ha"
+    ],
+    [
+     1.12,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "OFFICER",
+   "text": "Hehehe! Ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hehehe!"
+    ],
+    [
+     1.12,
+     "Ha"
+    ],
+    [
+     1.36,
+     "ha"
+    ],
+    [
+     1.653,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_2.mp3",
+   "who": "APPA",
+   "text": "Ha ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.293,
+     "ha"
+    ],
+    [
+     0.693,
+     "ha"
+    ],
+    [
+     1.067,
+     "ha"
+    ],
+    [
+     1.36,
+     "ha"
+    ],
+    [
+     1.6,
+     "ha"
+    ],
+    [
+     1.8,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

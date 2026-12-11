@@ -1,0 +1,28 @@
+{
+ "slug": "memorised_answers", "title": "Since Childhood",
+ "model": "eleven_multilingual_v2", "laugh_model": "eleven_v3",
+ "voices": {
+  "OFFICER": {"id": "onwK4e9ZLuTAKqWW03F9", "settings": {"stability": 0.75, "similarity_boost": 0.8, "style": 0.0, "speed": 0.93}},
+  "ARJUN":   {"id": "bIHbv24MWmeRgasZH58o", "settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.45, "speed": 1.05}}
+ },
+ "lines": [
+  {"who":"OFFICER","text":"Good morning. How are you?","pause":0.35},
+  {"who":"ARJUN","text":"Since childhood, I dreamed of studying in your esteemed country.","pause":0.5},
+  {"who":"OFFICER","text":"I asked how you are.","pause":0.4},
+  {"who":"ARJUN","text":"I am fine, sir. Since childhood, I dreamed of studying in your esteemed country.","pause":0.5},
+  {"who":"OFFICER","text":"Which course have you chosen?","pause":0.3},
+  {"who":"ARJUN","text":"Since childhood... I dreamed of studying...","pause":0.5},
+  {"who":"OFFICER","text":"That is not a course.","pause":0.45},
+  {"who":"ARJUN","text":"Sir, it is the only answer I memorised.","pause":0.6},
+  {"who":"OFFICER","text":"Who is sponsoring you?","pause":0.3},
+  {"who":"ARJUN","text":"Since childhood...","pause":0.5},
+  {"who":"OFFICER","text":"Arjun. Take a breath.","pause":0.5},
+  {"who":"ARJUN","text":"Yes, sir. Since childhood, I have been breathing.","pause":0.7},
+  {"who":"OFFICER","text":"Good. Now, in your own words. Why this course?","pause":0.8},
+  {"who":"ARJUN","text":"Sir... honestly... I just like computers.","pause":0.9},
+  {"who":"OFFICER","text":"That was the best answer so far.","pause":0.5},
+  {"who":"ARJUN","text":"Sir, I did not memorise that one.","pause":0.7},
+  {"who":"OFFICER","text":"I know. Next.","pause":0.5}
+ ],
+ "laughs": [["ARJUN","Ha ha ha ha ha ha!"],["OFFICER","Hahaha! Ha ha ha!"]]
+}

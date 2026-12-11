@@ -1,0 +1,636 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "OFFICER",
+   "text": "Good morning. Name?",
+   "words": [
+    [
+     0.1,
+     "Good"
+    ],
+    [
+     0.31275,
+     "morning"
+    ],
+    [
+     1.738833,
+     "Name"
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "AMMA",
+   "text": "Arjun Kumar.",
+   "words": [
+    [
+     0.1,
+     "Arjun"
+    ],
+    [
+     0.516666,
+     "Kumar"
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "OFFICER",
+   "text": "Madam, I asked the student.",
+   "words": [
+    [
+     0.1,
+     "Madam"
+    ],
+    [
+     0.778208,
+     "I"
+    ],
+    [
+     0.871291,
+     "asked"
+    ],
+    [
+     1.217041,
+     "the"
+    ],
+    [
+     1.296791,
+     "student"
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "AMMA",
+   "text": "He is shy. I am his spokesperson.",
+   "words": [
+    [
+     0.1,
+     "He"
+    ],
+    [
+     0.407,
+     "is"
+    ],
+    [
+     0.527625,
+     "shy"
+    ],
+    [
+     1.69475,
+     "I"
+    ],
+    [
+     1.925,
+     "am"
+    ],
+    [
+     2.023666,
+     "his"
+    ],
+    [
+     2.177208,
+     "spokesperson"
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "OFFICER",
+   "text": "Which course?",
+   "words": [
+    [
+     0.1,
+     "Which"
+    ],
+    [
+     0.432458,
+     "course"
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "AMMA",
+   "text": "Computer Science. Master's. Best course. Sharma ji's son also did it.",
+   "words": [
+    [
+     0.1,
+     "Computer"
+    ],
+    [
+     0.670166,
+     "Science"
+    ],
+    [
+     1.946916,
+     "Master's"
+    ],
+    [
+     3.471041,
+     "Best"
+    ],
+    [
+     3.87675,
+     "course"
+    ],
+    [
+     5.071916,
+     "Sharma"
+    ],
+    [
+     5.554375,
+     "ji's"
+    ],
+    [
+     5.872375,
+     "son"
+    ],
+    [
+     6.1465,
+     "also"
+    ],
+    [
+     6.53025,
+     "did"
+    ],
+    [
+     6.705708,
+     "it"
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "OFFICER",
+   "text": "Arjun, why this course?",
+   "words": [
+    [
+     0.1,
+     "Arjun"
+    ],
+    [
+     0.93775,
+     "why"
+    ],
+    [
+     1.177125,
+     "this"
+    ],
+    [
+     1.429791,
+     "course"
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "ARJUN",
+   "text": "Because...",
+   "words": [
+    [
+     0.101,
+     "Because"
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "AMMA",
+   "text": "Because he loves computers! Since age five! He fixed our mixer!",
+   "words": [
+    [
+     0.1,
+     "Because"
+    ],
+    [
+     0.560541,
+     "he"
+    ],
+    [
+     0.681125,
+     "loves"
+    ],
+    [
+     1.021041,
+     "computers"
+    ],
+    [
+     2.55,
+     "Since"
+    ],
+    [
+     2.988583,
+     "age"
+    ],
+    [
+     3.207875,
+     "five"
+    ],
+    [
+     4.392125,
+     "He"
+    ],
+    [
+     4.589458,
+     "fixed"
+    ],
+    [
+     4.951333,
+     "our"
+    ],
+    [
+     5.082875,
+     "mixer"
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "OFFICER",
+   "text": "Who is sponsoring?",
+   "words": [
+    [
+     0.1,
+     "Who"
+    ],
+    [
+     0.37925,
+     "is"
+    ],
+    [
+     0.51225,
+     "sponsoring"
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "AMMA",
+   "text": "I am. His father also. His grandmother also. And my bangle.",
+   "words": [
+    [
+     0.1,
+     "I"
+    ],
+    [
+     0.407,
+     "am"
+    ],
+    [
+     1.4535,
+     "His"
+    ],
+    [
+     1.716666,
+     "father"
+    ],
+    [
+     2.15525,
+     "also"
+    ],
+    [
+     3.350458,
+     "His"
+    ],
+    [
+     3.580708,
+     "grandmother"
+    ],
+    [
+     4.227625,
+     "also"
+    ],
+    [
+     5.422791,
+     "And"
+    ],
+    [
+     5.675,
+     "my"
+    ],
+    [
+     5.8285,
+     "bangle"
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "OFFICER",
+   "text": "Madam, a bangle is not a financial document.",
+   "words": [
+    [
+     0.1,
+     "Madam"
+    ],
+    [
+     0.818083,
+     "a"
+    ],
+    [
+     0.897875,
+     "bangle"
+    ],
+    [
+     1.389875,
+     "is"
+    ],
+    [
+     1.549458,
+     "not"
+    ],
+    [
+     1.775541,
+     "a"
+    ],
+    [
+     1.842041,
+     "financial"
+    ],
+    [
+     2.520208,
+     "document"
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "AMMA",
+   "text": "Sir, it is a very good bangle.",
+   "words": [
+    [
+     0.1,
+     "Sir"
+    ],
+    [
+     0.670166,
+     "it"
+    ],
+    [
+     0.812708,
+     "is"
+    ],
+    [
+     0.922375,
+     "a"
+    ],
+    [
+     0.988166,
+     "very"
+    ],
+    [
+     1.306125,
+     "good"
+    ],
+    [
+     1.5035,
+     "bangle"
+    ]
+   ]
+  },
+  {
+   "file": "line_13.mp3",
+   "who": "OFFICER",
+   "text": "Please wait outside.",
+   "words": [
+    [
+     0.1,
+     "Please"
+    ],
+    [
+     0.405833,
+     "wait"
+    ],
+    [
+     0.711708,
+     "outside"
+    ]
+   ]
+  },
+  {
+   "file": "line_14.mp3",
+   "who": "AMMA",
+   "text": "Okay. I will listen from outside also.",
+   "words": [
+    [
+     0.1,
+     "Okay"
+    ],
+    [
+     1.354833,
+     "I"
+    ],
+    [
+     1.607,
+     "will"
+    ],
+    [
+     1.738583,
+     "listen"
+    ],
+    [
+     2.0785,
+     "from"
+    ],
+    [
+     2.297791,
+     "outside"
+    ],
+    [
+     2.802208,
+     "also"
+    ]
+   ]
+  },
+  {
+   "file": "line_15.mp3",
+   "who": "OFFICER",
+   "text": "Arjun. Do you want to say something yourself?",
+   "words": [
+    [
+     0.1,
+     "Arjun"
+    ],
+    [
+     1.672333,
+     "Do"
+    ],
+    [
+     1.818625,
+     "you"
+    ],
+    [
+     1.925,
+     "want"
+    ],
+    [
+     2.111166,
+     "to"
+    ],
+    [
+     2.190958,
+     "say"
+    ],
+    [
+     2.417041,
+     "something"
+    ],
+    [
+     2.82925,
+     "yourself"
+    ]
+   ]
+  },
+  {
+   "file": "line_16.mp3",
+   "who": "ARJUN",
+   "text": "Sir... which course did she say?",
+   "words": [
+    [
+     0.101,
+     "Sir"
+    ],
+    [
+     0.534708,
+     "which"
+    ],
+    [
+     0.840833,
+     "course"
+    ],
+    [
+     1.249,
+     "did"
+    ],
+    [
+     1.453041,
+     "she"
+    ],
+    [
+     1.708166,
+     "say"
+    ]
+   ]
+  },
+  {
+   "file": "line_17.mp3",
+   "who": "AMMA",
+   "text": "COMPUTER SCIENCE!",
+   "words": [
+    [
+     0.1,
+     "COMPUTER"
+    ],
+    [
+     0.701833,
+     "SCIENCE"
+    ]
+   ]
+  },
+  {
+   "file": "line_18.mp3",
+   "who": "OFFICER",
+   "text": "Next.",
+   "words": [
+    [
+     0.1,
+     "Next"
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "ARJUN",
+   "text": "Ha ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.101,
+     "Ha"
+    ],
+    [
+     0.330625,
+     "ha"
+    ],
+    [
+     0.521958,
+     "ha"
+    ],
+    [
+     0.726,
+     "ha"
+    ],
+    [
+     0.930083,
+     "ha"
+    ],
+    [
+     1.121416,
+     "ha"
+    ],
+    [
+     1.3,
+     "ha"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "OFFICER",
+   "text": "Hahaha! Ha ha ha!",
+   "words": [
+    [
+     0.1,
+     "Hahaha"
+    ],
+    [
+     1.885125,
+     "Ha"
+    ],
+    [
+     2.190958,
+     "ha"
+    ],
+    [
+     2.4835,
+     "ha"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_2.mp3",
+   "who": "AMMA",
+   "text": "Ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.1,
+     "Ha"
+    ],
+    [
+     0.363166,
+     "ha"
+    ],
+    [
+     0.538583,
+     "ha"
+    ],
+    [
+     0.703083,
+     "ha"
+    ],
+    [
+     0.867541,
+     "ha"
+    ],
+    [
+     1.021041,
+     "ha"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,627 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "OFFICER",
+   "text": "Good morning. Documents, please.",
+   "words": [
+    [
+     0.0,
+     "Good"
+    ],
+    [
+     0.255,
+     "morning."
+    ],
+    [
+     1.045,
+     "Documents,"
+    ],
+    [
+     1.602,
+     "please."
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "APPA",
+   "text": "Ready, sir. Everything is ready.",
+   "words": [
+    [
+     0.0,
+     "Ready,"
+    ],
+    [
+     0.36,
+     "sir."
+    ],
+    [
+     1.022,
+     "Everything"
+    ],
+    [
+     1.544,
+     "is"
+    ],
+    [
+     1.73,
+     "ready."
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "OFFICER",
+   "text": "Passport, admission letter, bank statement.",
+   "words": [
+    [
+     0.0,
+     "Passport,"
+    ],
+    [
+     1.033,
+     "admission"
+    ],
+    [
+     1.544,
+     "letter,"
+    ],
+    [
+     2.229,
+     "bank"
+    ],
+    [
+     2.554,
+     "statement."
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "APPA",
+   "text": "Also his L K G report card. First in rhymes.",
+   "words": [
+    [
+     0.0,
+     "Also"
+    ],
+    [
+     0.534,
+     "his"
+    ],
+    [
+     0.824,
+     "L"
+    ],
+    [
+     1.068,
+     "K"
+    ],
+    [
+     1.347,
+     "G"
+    ],
+    [
+     1.614,
+     "report"
+    ],
+    [
+     2.009,
+     "card."
+    ],
+    [
+     2.74,
+     "First"
+    ],
+    [
+     3.065,
+     "in"
+    ],
+    [
+     3.204,
+     "rhymes."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "OFFICER",
+   "text": "I did not ask for that.",
+   "words": [
+    [
+     0.0,
+     "I"
+    ],
+    [
+     0.197,
+     "did"
+    ],
+    [
+     0.395,
+     "not"
+    ],
+    [
+     0.592,
+     "ask"
+    ],
+    [
+     0.929,
+     "for"
+    ],
+    [
+     1.08,
+     "that."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "APPA",
+   "text": "Vaccination card also. Very good vaccination.",
+   "words": [
+    [
+     0.0,
+     "Vaccination"
+    ],
+    [
+     0.72,
+     "card"
+    ],
+    [
+     1.01,
+     "also."
+    ],
+    [
+     2.009,
+     "Very"
+    ],
+    [
+     2.334,
+     "good"
+    ],
+    [
+     2.566,
+     "vaccination."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "OFFICER",
+   "text": "Sir. Financial documents only.",
+   "words": [
+    [
+     0.0,
+     "Sir."
+    ],
+    [
+     0.778,
+     "Financial"
+    ],
+    [
+     1.347,
+     "documents"
+    ],
+    [
+     1.8,
+     "only."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "APPA",
+   "text": "Then you will need this. Electricity bill. Always paid on time.",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.244,
+     "you"
+    ],
+    [
+     0.36,
+     "will"
+    ],
+    [
+     0.534,
+     "need"
+    ],
+    [
+     0.731,
+     "this."
+    ],
+    [
+     1.625,
+     "Electricity"
+    ],
+    [
+     2.415,
+     "bill."
+    ],
+    [
+     3.286,
+     "Always"
+    ],
+    [
+     3.785,
+     "paid"
+    ],
+    [
+     4.133,
+     "on"
+    ],
+    [
+     4.296,
+     "time."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "OFFICER",
+   "text": "Sir, that is a wedding invitation.",
+   "words": [
+    [
+     0.0,
+     "Sir,"
+    ],
+    [
+     0.789,
+     "that"
+    ],
+    [
+     1.01,
+     "is"
+    ],
+    [
+     1.138,
+     "a"
+    ],
+    [
+     1.231,
+     "wedding"
+    ],
+    [
+     1.556,
+     "invitation."
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "APPA",
+   "text": "Cousin's wedding! Sixty sovereigns of gold is mentioned inside. Strong finances.",
+   "words": [
+    [
+     0.0,
+     "Cousin's"
+    ],
+    [
+     0.499,
+     "wedding!"
+    ],
+    [
+     1.254,
+     "Sixty"
+    ],
+    [
+     1.73,
+     "sovereigns"
+    ],
+    [
+     2.206,
+     "of"
+    ],
+    [
+     2.334,
+     "gold"
+    ],
+    [
+     2.67,
+     "is"
+    ],
+    [
+     2.821,
+     "mentioned"
+    ],
+    [
+     3.251,
+     "inside."
+    ],
+    [
+     4.145,
+     "Strong"
+    ],
+    [
+     4.667,
+     "finances."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "OFFICER",
+   "text": "Sir, that is the gift list.",
+   "words": [
+    [
+     0.0,
+     "Sir,"
+    ],
+    [
+     0.848,
+     "that"
+    ],
+    [
+     1.057,
+     "is"
+    ],
+    [
+     1.173,
+     "the"
+    ],
+    [
+     1.277,
+     "gift"
+    ],
+    [
+     1.533,
+     "list."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "APPA",
+   "text": "Then please tell me, sir. Which page is the problem?",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.279,
+     "please"
+    ],
+    [
+     0.604,
+     "tell"
+    ],
+    [
+     0.848,
+     "me,"
+    ],
+    [
+     1.01,
+     "sir."
+    ],
+    [
+     1.683,
+     "Which"
+    ],
+    [
+     1.962,
+     "page"
+    ],
+    [
+     2.334,
+     "is"
+    ],
+    [
+     2.473,
+     "the"
+    ],
+    [
+     2.577,
+     "problem?"
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "OFFICER",
+   "text": "The checklist is one page.",
+   "words": [
+    [
+     0.0,
+     "The"
+    ],
+    [
+     0.197,
+     "checklist"
+    ],
+    [
+     0.673,
+     "is"
+    ],
+    [
+     0.836,
+     "one"
+    ],
+    [
+     1.068,
+     "page."
+    ]
+   ]
+  },
+  {
+   "file": "line_13.mp3",
+   "who": "APPA",
+   "text": "I know! Page one of two hundred and twelve.",
+   "words": [
+    [
+     0.0,
+     "I"
+    ],
+    [
+     0.174,
+     "know!"
+    ],
+    [
+     0.708,
+     "Page"
+    ],
+    [
+     1.022,
+     "one"
+    ],
+    [
+     1.196,
+     "of"
+    ],
+    [
+     1.312,
+     "two"
+    ],
+    [
+     1.625,
+     "hundred"
+    ],
+    [
+     1.962,
+     "and"
+    ],
+    [
+     2.09,
+     "twelve."
+    ]
+   ]
+  },
+  {
+   "file": "line_14.mp3",
+   "who": "ARJUN",
+   "text": "Sir... he also brought the tiffin.",
+   "words": [
+    [
+     0.0,
+     "Sir..."
+    ],
+    [
+     0.639,
+     "he"
+    ],
+    [
+     0.766,
+     "also"
+    ],
+    [
+     1.022,
+     "brought"
+    ],
+    [
+     1.254,
+     "the"
+    ],
+    [
+     1.358,
+     "tiffin."
+    ]
+   ]
+  },
+  {
+   "file": "line_15.mp3",
+   "who": "OFFICER",
+   "text": "Next.",
+   "words": [
+    [
+     0.0,
+     "Next."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "ARJUN",
+   "text": "Ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.32,
+     "ha"
+    ],
+    [
+     0.72,
+     "ha"
+    ],
+    [
+     0.933,
+     "ha"
+    ],
+    [
+     1.067,
+     "ha"
+    ],
+    [
+     1.253,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "OFFICER",
+   "text": "Hahaha! Ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hahaha!"
+    ],
+    [
+     1.36,
+     "Ha"
+    ],
+    [
+     1.68,
+     "ha"
+    ],
+    [
+     1.947,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_2.mp3",
+   "who": "APPA",
+   "text": "Ha ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.213,
+     "ha"
+    ],
+    [
+     0.64,
+     "ha"
+    ],
+    [
+     1.093,
+     "ha"
+    ],
+    [
+     1.493,
+     "ha"
+    ],
+    [
+     1.8,
+     "ha"
+    ],
+    [
+     1.92,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

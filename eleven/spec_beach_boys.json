@@ -1,0 +1,97 @@
+{
+ "slug": "beach_boys",
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "voices": {
+  "TEJA": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 0.98
+   }
+  },
+  "KIRAN": {
+   "id": "N2lVS1w4EtoT3dr4eOWO",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.55,
+    "speed": 1.05
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "TEJA",
+   "text": "Bro, I am planning to study in Canada. Very easy plan.",
+   "pause": 0.3
+  },
+  {
+   "who": "KIRAN",
+   "text": "Tell me the plan.",
+   "pause": 0.3
+  },
+  {
+   "who": "TEJA",
+   "text": "Step one, sit on the beach. Step two, think. Step three, visa comes automatically.",
+   "pause": 0.55
+  },
+  {
+   "who": "KIRAN",
+   "text": "Bro, this is my sandcastle. Solid foundation. And your plan is... that wave.",
+   "pause": 0.4
+  },
+  {
+   "who": "TEJA",
+   "text": "What wave?",
+   "pause": 0.45
+  },
+  {
+   "who": "KIRAN",
+   "text": "That wave.",
+   "pause": 0.9
+  },
+  {
+   "who": "TEJA",
+   "text": "Okay okay. What is the foundation for a visa?",
+   "pause": 0.35
+  },
+  {
+   "who": "KIRAN",
+   "text": "Right country, right university, right documents.",
+   "pause": 0.4
+  },
+  {
+   "who": "TEJA",
+   "text": "Who tells me all that?",
+   "pause": 0.35
+  },
+  {
+   "who": "KIRAN",
+   "text": "V Visas. Proper guidance, no guessing.",
+   "pause": 0.6
+  },
+  {
+   "who": "TEJA",
+   "text": "Bro, a crab just took my coconut.",
+   "pause": 0.55
+  },
+  {
+   "who": "KIRAN",
+   "text": "Even the crab has a better plan.",
+   "pause": 0.8
+  }
+ ],
+ "laughs": [
+  [
+   "TEJA",
+   "Ha ha ha ha ha ha!"
+  ],
+  [
+   "KIRAN",
+   "Hahaha! Ha ha ha!"
+  ]
+ ]
+}

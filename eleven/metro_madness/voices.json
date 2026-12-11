@@ -1,0 +1,519 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "GUARD",
+   "text": "Madam, mind the gap.",
+   "words": [
+    [
+     0.0,
+     "Madam,"
+    ],
+    [
+     0.406,
+     "mind"
+    ],
+    [
+     0.697,
+     "the"
+    ],
+    [
+     0.813,
+     "gap."
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "PRIYA",
+   "text": "Yes yes. Also mind my documents. Study visa today!",
+   "words": [
+    [
+     0.0,
+     "Yes"
+    ],
+    [
+     0.372,
+     "yes."
+    ],
+    [
+     0.906,
+     "Also"
+    ],
+    [
+     1.254,
+     "mind"
+    ],
+    [
+     1.498,
+     "my"
+    ],
+    [
+     1.625,
+     "documents."
+    ],
+    [
+     2.31,
+     "Study"
+    ],
+    [
+     2.624,
+     "visa"
+    ],
+    [
+     2.891,
+     "today!"
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "GUARD",
+   "text": "Why so many files, madam?",
+   "words": [
+    [
+     0.0,
+     "Why"
+    ],
+    [
+     0.372,
+     "so"
+    ],
+    [
+     0.58,
+     "many"
+    ],
+    [
+     0.801,
+     "files,"
+    ],
+    [
+     1.254,
+     "madam?"
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "PRIYA",
+   "text": "Marksheets, photos, and my third standard drawing.",
+   "words": [
+    [
+     0.0,
+     "Marksheets,"
+    ],
+    [
+     0.697,
+     "photos,"
+    ],
+    [
+     1.207,
+     "and"
+    ],
+    [
+     1.382,
+     "my"
+    ],
+    [
+     1.521,
+     "third"
+    ],
+    [
+     1.8,
+     "standard"
+    ],
+    [
+     2.171,
+     "drawing."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "GUARD",
+   "text": "Third standard drawing?",
+   "words": [
+    [
+     0.0,
+     "Third"
+    ],
+    [
+     0.383,
+     "standard"
+    ],
+    [
+     0.813,
+     "drawing?"
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "PRIYA",
+   "text": "For extra curricular activities.",
+   "words": [
+    [
+     0.0,
+     "For"
+    ],
+    [
+     0.267,
+     "extra"
+    ],
+    [
+     0.627,
+     "curricular"
+    ],
+    [
+     1.126,
+     "activities."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "GUARD",
+   "text": "Madam. The officer wants the right documents. Not all the documents.",
+   "words": [
+    [
+     0.0,
+     "Madam."
+    ],
+    [
+     0.929,
+     "The"
+    ],
+    [
+     1.103,
+     "officer"
+    ],
+    [
+     1.474,
+     "wants"
+    ],
+    [
+     1.718,
+     "the"
+    ],
+    [
+     1.846,
+     "right"
+    ],
+    [
+     2.125,
+     "documents."
+    ],
+    [
+     3.111,
+     "Not"
+    ],
+    [
+     3.379,
+     "all"
+    ],
+    [
+     3.669,
+     "the"
+    ],
+    [
+     3.773,
+     "documents."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "PRIYA",
+   "text": "How will I know which are right?",
+   "words": [
+    [
+     0.0,
+     "How"
+    ],
+    [
+     0.221,
+     "will"
+    ],
+    [
+     0.43,
+     "I"
+    ],
+    [
+     0.511,
+     "know"
+    ],
+    [
+     0.72,
+     "which"
+    ],
+    [
+     0.929,
+     "are"
+    ],
+    [
+     1.057,
+     "right?"
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "GUARD",
+   "text": "Even our metro has a route map. Your visa needs one too. V Visas.",
+   "words": [
+    [
+     0.0,
+     "Even"
+    ],
+    [
+     0.383,
+     "our"
+    ],
+    [
+     0.592,
+     "metro"
+    ],
+    [
+     1.173,
+     "has"
+    ],
+    [
+     1.393,
+     "a"
+    ],
+    [
+     1.486,
+     "route"
+    ],
+    [
+     1.776,
+     "map."
+    ],
+    [
+     2.473,
+     "Your"
+    ],
+    [
+     2.717,
+     "visa"
+    ],
+    [
+     3.007,
+     "needs"
+    ],
+    [
+     3.262,
+     "one"
+    ],
+    [
+     3.471,
+     "too."
+    ],
+    [
+     4.168,
+     "V"
+    ],
+    [
+     4.412,
+     "Visas."
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "PRIYA",
+   "text": "So next stop, visa approved?",
+   "words": [
+    [
+     0.0,
+     "So"
+    ],
+    [
+     0.221,
+     "next"
+    ],
+    [
+     0.453,
+     "stop,"
+    ],
+    [
+     0.813,
+     "visa"
+    ],
+    [
+     1.103,
+     "approved?"
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "GUARD",
+   "text": "No guarantee, madam. Only the right process.",
+   "words": [
+    [
+     0.0,
+     "No"
+    ],
+    [
+     0.325,
+     "guarantee,"
+    ],
+    [
+     0.906,
+     "madam."
+    ],
+    [
+     1.614,
+     "Only"
+    ],
+    [
+     1.881,
+     "the"
+    ],
+    [
+     2.009,
+     "right"
+    ],
+    [
+     2.264,
+     "process."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "PRIYA",
+   "text": "Okay. But why did my train just leave?",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.894,
+     "But"
+    ],
+    [
+     1.057,
+     "why"
+    ],
+    [
+     1.207,
+     "did"
+    ],
+    [
+     1.382,
+     "my"
+    ],
+    [
+     1.509,
+     "train"
+    ],
+    [
+     1.776,
+     "just"
+    ],
+    [
+     1.985,
+     "leave?"
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "GUARD",
+   "text": "Madam, the gap was minded. You were not.",
+   "words": [
+    [
+     0.0,
+     "Madam,"
+    ],
+    [
+     0.464,
+     "the"
+    ],
+    [
+     0.569,
+     "gap"
+    ],
+    [
+     0.789,
+     "was"
+    ],
+    [
+     0.952,
+     "minded."
+    ],
+    [
+     1.73,
+     "You"
+    ],
+    [
+     1.916,
+     "were"
+    ],
+    [
+     2.067,
+     "not."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "PRIYA",
+   "text": "Ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.16,
+     "ha"
+    ],
+    [
+     0.4,
+     "ha"
+    ],
+    [
+     0.613,
+     "ha"
+    ],
+    [
+     0.8,
+     "ha"
+    ],
+    [
+     1.013,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "GUARD",
+   "text": "Hahaha! Ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hahaha!"
+    ],
+    [
+     1.227,
+     "Ha"
+    ],
+    [
+     1.36,
+     "ha"
+    ],
+    [
+     1.627,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

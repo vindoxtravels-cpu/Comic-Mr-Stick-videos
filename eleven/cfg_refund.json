@@ -1,0 +1,197 @@
+{
+ "panel_top": "SPECIAL OFFER",
+ "panel_num": "100%",
+ "window": "SHARMA OVERSEAS",
+ "window_size": 20,
+ "poster": [
+  "*TERMS",
+  "AND",
+  "CONDITIONS",
+  "(TINY)"
+ ],
+ "desk": "CONSULTANCY",
+ "officer_shirt": [
+  104,
+  108,
+  118,
+  255
+ ],
+ "badge": "100%",
+ "labels": {
+  "OFFICER": "AGENT"
+ },
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "slug": "refund_policy",
+ "title": "Refund Policy",
+ "out": "Refund_Policy_Script14.mp4",
+ "third": "APPA",
+ "voices": {
+  "OFFICER": {
+   "id": "N2lVS1w4EtoT3dr4eOWO",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.55,
+    "speed": 1.05
+   }
+  },
+  "APPA": {
+   "id": "pqHfZKP75CvOlQylNhV4",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.08
+   }
+  },
+  "ARJUN": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 0.98
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "APPA",
+   "text": "Sir, my son's visa was rejected. Refund, please.",
+   "pause": 0.4
+  },
+  {
+   "who": "OFFICER",
+   "text": "Refund? Our policy is very clear.",
+   "pause": 0.4
+  },
+  {
+   "who": "APPA",
+   "text": "Show me.",
+   "pause": 0.3
+  },
+  {
+   "who": "OFFICER",
+   "text": "Page nine, point forty two. In small letters.",
+   "pause": 0.5
+  },
+  {
+   "who": "APPA",
+   "text": "I see only an ant.",
+   "pause": 0.6
+  },
+  {
+   "who": "OFFICER",
+   "text": "Yes. The ant is the policy.",
+   "pause": 0.8
+  },
+  {
+   "who": "ARJUN",
+   "text": "Sir, it says non refundable.",
+   "pause": 0.4
+  },
+  {
+   "who": "OFFICER",
+   "text": "Non refundable. It is a technical term.",
+   "pause": 0.6
+  },
+  {
+   "who": "APPA",
+   "text": "And the guarantee badge?",
+   "pause": 0.4
+  },
+  {
+   "who": "OFFICER",
+   "text": "Guarantee of effort. We tried very hard. Mentally.",
+   "pause": 0.6
+  },
+  {
+   "who": "APPA",
+   "text": "Then I also paid. Mentally.",
+   "pause": 0.8
+  },
+  {
+   "who": "OFFICER",
+   "text": "...Tea?",
+   "pause": 0.7
+  },
+  {
+   "who": "APPA",
+   "text": "No tea. Next time we read the official website.",
+   "pause": 0.6
+  },
+  {
+   "who": "ARJUN",
+   "text": "Appa, that was my idea.",
+   "pause": 0.5
+  },
+  {
+   "who": "APPA",
+   "text": "Then why did we come here?",
+   "pause": 0.6
+  },
+  {
+   "who": "ARJUN",
+   "text": "Tea.",
+   "pause": 0.6
+  }
+ ],
+ "laughs": [
+  [
+   "ARJUN",
+   "Ha ha ha ha ha!"
+  ],
+  [
+   "OFFICER",
+   "Hehehe! Ha ha ha!"
+  ],
+  [
+   "APPA",
+   "Ha ha ha ha ha ha ha!"
+  ]
+ ],
+ "emph": [
+  "REFUND",
+  "ANT",
+  "POLICY",
+  "TECHNICAL",
+  "MENTALLY",
+  "TEA",
+  "WEBSITE"
+ ],
+ "stamps": {
+  "5": [
+   "THE ANT",
+   "IS THE POLICY"
+  ],
+  "15": [
+   "NON-REFUNDABLE",
+   "TECHNICAL TERM"
+  ]
+ },
+ "off_point": [
+  1,
+  7
+ ],
+ "pose_by_line": {
+  "0": "gesture",
+  "2": "gesture2",
+  "4": "point_left",
+  "8": "gesture",
+  "10": "shock",
+  "12": "gesture2",
+  "14": "shock"
+ },
+ "shock_lines": [
+  10,
+  14
+ ],
+ "zoom_line": 13,
+ "sweat_line": 6,
+ "deadpan_from": 9,
+ "shrug_lines": [
+  13,
+  15
+ ]
+}

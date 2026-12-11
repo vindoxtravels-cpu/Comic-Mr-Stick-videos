@@ -1,0 +1,429 @@
+{
+ "lines": [
+  {
+   "file": "line_00.wav",
+   "who": "ARJUN",
+   "text": "After my course, I will stay here forever.",
+   "words": [
+    [
+     0.0,
+     "After"
+    ],
+    [
+     0.329,
+     "my"
+    ],
+    [
+     0.506,
+     "course,"
+    ],
+    [
+     0.885,
+     "I"
+    ],
+    [
+     1.011,
+     "will"
+    ],
+    [
+     1.289,
+     "stay"
+    ],
+    [
+     1.567,
+     "here"
+    ],
+    [
+     1.845,
+     "forever."
+    ]
+   ]
+  },
+  {
+   "file": "line_01.wav",
+   "who": "OFFICER",
+   "text": "Post-study work has a time limit.",
+   "words": [
+    [
+     0.0,
+     "Post-study"
+    ],
+    [
+     0.823,
+     "work"
+    ],
+    [
+     1.254,
+     "has"
+    ],
+    [
+     1.607,
+     "a"
+    ],
+    [
+     1.802,
+     "time"
+    ],
+    [
+     2.233,
+     "limit."
+    ]
+   ]
+  },
+  {
+   "file": "line_02.wav",
+   "who": "ARJUN",
+   "text": "How long? Forever minus one day?",
+   "words": [
+    [
+     0.0,
+     "How"
+    ],
+    [
+     0.264,
+     "long?"
+    ],
+    [
+     0.587,
+     "Forever"
+    ],
+    [
+     1.086,
+     "minus"
+    ],
+    [
+     1.467,
+     "one"
+    ],
+    [
+     1.732,
+     "day?"
+    ]
+   ]
+  },
+  {
+   "file": "line_03.wav",
+   "who": "OFFICER",
+   "text": "It depends on the country and your course.",
+   "words": [
+    [
+     0.0,
+     "It"
+    ],
+    [
+     0.215,
+     "depends"
+    ],
+    [
+     0.736,
+     "on"
+    ],
+    [
+     0.951,
+     "the"
+    ],
+    [
+     1.227,
+     "country"
+    ],
+    [
+     1.749,
+     "and"
+    ],
+    [
+     2.025,
+     "your"
+    ],
+    [
+     2.363,
+     "course."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.wav",
+   "who": "ARJUN",
+   "text": "Then I will study the rules like I study for exams.",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.274,
+     "I"
+    ],
+    [
+     0.398,
+     "will"
+    ],
+    [
+     0.672,
+     "study"
+    ],
+    [
+     0.996,
+     "the"
+    ],
+    [
+     1.219,
+     "rules"
+    ],
+    [
+     1.543,
+     "like"
+    ],
+    [
+     1.817,
+     "I"
+    ],
+    [
+     1.941,
+     "study"
+    ],
+    [
+     2.265,
+     "for"
+    ],
+    [
+     2.489,
+     "exams."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.wav",
+   "who": "OFFICER",
+   "text": "Check the official immigration site. Not your cousin's group chat.",
+   "words": [
+    [
+     0.0,
+     "Check"
+    ],
+    [
+     0.393,
+     "the"
+    ],
+    [
+     0.665,
+     "official"
+    ],
+    [
+     1.239,
+     "immigration"
+    ],
+    [
+     1.994,
+     "site."
+    ],
+    [
+     2.326,
+     "Not"
+    ],
+    [
+     2.598,
+     "your"
+    ],
+    [
+     2.93,
+     "cousin's"
+    ],
+    [
+     3.444,
+     "group"
+    ],
+    [
+     3.837,
+     "chat."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.wav",
+   "who": "ARJUN",
+   "text": "My cousin says it's unlimited.",
+   "words": [
+    [
+     0.0,
+     "My"
+    ],
+    [
+     0.189,
+     "cousin"
+    ],
+    [
+     0.593,
+     "says"
+    ],
+    [
+     0.889,
+     "it's"
+    ],
+    [
+     1.132,
+     "unlimited."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.wav",
+   "who": "OFFICER",
+   "text": "Your cousin also says the canteen food is free.",
+   "words": [
+    [
+     0.0,
+     "Your"
+    ],
+    [
+     0.393,
+     "cousin"
+    ],
+    [
+     0.929,
+     "also"
+    ],
+    [
+     1.322,
+     "says"
+    ],
+    [
+     1.715,
+     "the"
+    ],
+    [
+     2.036,
+     "canteen"
+    ],
+    [
+     2.644,
+     "food"
+    ],
+    [
+     3.037,
+     "is"
+    ],
+    [
+     3.287,
+     "free."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.wav",
+   "who": "ARJUN",
+   "text": "Is it not free?",
+   "words": [
+    [
+     0.0,
+     "Is"
+    ],
+    [
+     0.223,
+     "it"
+    ],
+    [
+     0.447,
+     "not"
+    ],
+    [
+     0.734,
+     "free?"
+    ]
+   ]
+  },
+  {
+   "file": "line_09.wav",
+   "who": "OFFICER",
+   "text": "Arjun... sit. Read the official page.",
+   "words": [
+    [
+     0.0,
+     "Arjun..."
+    ],
+    [
+     0.535,
+     "sit."
+    ],
+    [
+     0.906,
+     "Read"
+    ],
+    [
+     1.359,
+     "the"
+    ],
+    [
+     1.73,
+     "official"
+    ],
+    [
+     2.512,
+     "page."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.wav",
+   "who": "ARJUN",
+   "text": "Okay. Read. Then check. Then stay.",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.331,
+     "Read."
+    ],
+    [
+     0.663,
+     "Then"
+    ],
+    [
+     0.994,
+     "check."
+    ],
+    [
+     1.385,
+     "Then"
+    ],
+    [
+     1.717,
+     "stay."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.wav",
+   "who": "OFFICER",
+   "text": "Stay after you check, not before.",
+   "words": [
+    [
+     0.0,
+     "Stay"
+    ],
+    [
+     0.404,
+     "after"
+    ],
+    [
+     0.882,
+     "you"
+    ],
+    [
+     1.213,
+     "check,"
+    ],
+    [
+     1.69,
+     "not"
+    ],
+    [
+     2.021,
+     "before."
+    ]
+   ]
+  }
+ ],
+ "laughs": []
+}

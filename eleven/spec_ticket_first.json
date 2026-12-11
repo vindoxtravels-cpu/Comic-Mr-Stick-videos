@@ -1,0 +1,24 @@
+{
+ "slug": "ticket_first", "title": "Ticket First",
+ "model": "eleven_multilingual_v2", "laugh_model": "eleven_v3",
+ "voices": {
+  "ARJUN": {"id": "bIHbv24MWmeRgasZH58o", "settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3, "speed": 0.98}},
+  "AMMA":  {"id": "XrExE9yKIg1WjnnlVkGX", "settings": {"stability": 0.6, "similarity_boost": 0.8, "style": 0.4, "speed": 0.98}}
+ },
+ "lines": [
+  {"who":"ARJUN","text":"Amma, I booked the flight."},
+  {"who":"AMMA","text":"Okay. Did the visa come?"},
+  {"who":"ARJUN","text":"Not yet."},
+  {"who":"AMMA","text":"Okay. Is the ticket refundable?"},
+  {"who":"ARJUN","text":"It has a learning experience policy."},
+  {"who":"AMMA","text":"Okay. How much was it?"},
+  {"who":"ARJUN","text":"Let's not discuss numbers."},
+  {"who":"AMMA","text":"Okay. And if the visa is refused?"},
+  {"who":"ARJUN","text":"Then the ticket also goes on a journey."},
+  {"who":"AMMA","text":"Okay."},
+  {"who":"AMMA","text":"Arjun, what is your Plan B?"},
+  {"who":"ARJUN","text":"Amma... V Visas checks the steps first. Then we book."},
+  {"who":"AMMA","text":"Okay. Good. Book after the visa."}
+ ],
+ "laughs": [["ARJUN", "Ha ha ha ha ha!"], ["AMMA", "Hahaha! Ha ha ha!"]]
+}

@@ -1,0 +1,519 @@
+{
+ "lines": [
+  {
+   "file": "line_00.wav",
+   "who": "APPA",
+   "text": "Arjun, your IELTS is six bands. Good, no?",
+   "words": [
+    [
+     0.0,
+     "Arjun,"
+    ],
+    [
+     0.443,
+     "your"
+    ],
+    [
+     0.817,
+     "IELTS"
+    ],
+    [
+     1.26,
+     "is"
+    ],
+    [
+     1.498,
+     "six"
+    ],
+    [
+     1.805,
+     "bands."
+    ],
+    [
+     2.247,
+     "Good,"
+    ],
+    [
+     2.622,
+     "no?"
+    ]
+   ]
+  },
+  {
+   "file": "line_01.wav",
+   "who": "ARJUN",
+   "text": "Good for some courses. Not all.",
+   "words": [
+    [
+     0.0,
+     "Good"
+    ],
+    [
+     0.306,
+     "for"
+    ],
+    [
+     0.557,
+     "some"
+    ],
+    [
+     0.864,
+     "courses."
+    ],
+    [
+     1.337,
+     "Not"
+    ],
+    [
+     1.588,
+     "all."
+    ]
+   ]
+  },
+  {
+   "file": "line_02.wav",
+   "who": "APPA",
+   "text": "Six is six. Like my cricket average.",
+   "words": [
+    [
+     0.0,
+     "Six"
+    ],
+    [
+     0.303,
+     "is"
+    ],
+    [
+     0.539,
+     "six."
+    ],
+    [
+     0.842,
+     "Like"
+    ],
+    [
+     1.212,
+     "my"
+    ],
+    [
+     1.448,
+     "cricket"
+    ],
+    [
+     2.02,
+     "average."
+    ]
+   ]
+  },
+  {
+   "file": "line_03.wav",
+   "who": "ARJUN",
+   "text": "Each university sets its own minimum for each course.",
+   "words": [
+    [
+     0.0,
+     "Each"
+    ],
+    [
+     0.28,
+     "university"
+    ],
+    [
+     0.866,
+     "sets"
+    ],
+    [
+     1.147,
+     "its"
+    ],
+    [
+     1.376,
+     "own"
+    ],
+    [
+     1.605,
+     "minimum"
+    ],
+    [
+     2.039,
+     "for"
+    ],
+    [
+     2.268,
+     "each"
+    ],
+    [
+     2.548,
+     "course."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.wav",
+   "who": "APPA",
+   "text": "So six is not enough?",
+   "words": [
+    [
+     0.0,
+     "So"
+    ],
+    [
+     0.213,
+     "six"
+    ],
+    [
+     0.486,
+     "is"
+    ],
+    [
+     0.699,
+     "not"
+    ],
+    [
+     0.972,
+     "enough?"
+    ]
+   ]
+  },
+  {
+   "file": "line_05.wav",
+   "who": "ARJUN",
+   "text": "Sometimes it needs six or seven in every part.",
+   "words": [
+    [
+     0.0,
+     "Sometimes"
+    ],
+    [
+     0.533,
+     "it"
+    ],
+    [
+     0.711,
+     "needs"
+    ],
+    [
+     1.041,
+     "six"
+    ],
+    [
+     1.269,
+     "or"
+    ],
+    [
+     1.447,
+     "seven"
+    ],
+    [
+     1.777,
+     "in"
+    ],
+    [
+     1.954,
+     "every"
+    ],
+    [
+     2.284,
+     "part."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.wav",
+   "who": "APPA",
+   "text": "Every part? Four exams?",
+   "words": [
+    [
+     0.0,
+     "Every"
+    ],
+    [
+     0.471,
+     "part?"
+    ],
+    [
+     0.87,
+     "Four"
+    ],
+    [
+     1.268,
+     "exams?"
+    ]
+   ]
+  },
+  {
+   "file": "line_07.wav",
+   "who": "ARJUN",
+   "text": "One test. Four parts. Same fee.",
+   "words": [
+    [
+     0.0,
+     "One"
+    ],
+    [
+     0.293,
+     "test."
+    ],
+    [
+     0.651,
+     "Four"
+    ],
+    [
+     1.009,
+     "parts."
+    ],
+    [
+     1.433,
+     "Same"
+    ],
+    [
+     1.791,
+     "fee."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.wav",
+   "who": "APPA",
+   "text": "Then I will score six in each part. Six, six, six, six. Six plus!",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.387,
+     "I"
+    ],
+    [
+     0.563,
+     "will"
+    ],
+    [
+     0.95,
+     "score"
+    ],
+    [
+     1.408,
+     "six"
+    ],
+    [
+     1.725,
+     "in"
+    ],
+    [
+     1.971,
+     "each"
+    ],
+    [
+     2.358,
+     "part."
+    ],
+    [
+     2.746,
+     "Six,"
+    ],
+    [
+     3.062,
+     "six,"
+    ],
+    [
+     3.379,
+     "six,"
+    ],
+    [
+     3.696,
+     "six."
+    ],
+    [
+     4.013,
+     "Six"
+    ],
+    [
+     4.33,
+     "plus!"
+    ]
+   ]
+  },
+  {
+   "file": "line_09.wav",
+   "who": "ARJUN",
+   "text": "Appa, the score is per test, not per part.",
+   "words": [
+    [
+     0.0,
+     "Appa,"
+    ],
+    [
+     0.276,
+     "the"
+    ],
+    [
+     0.502,
+     "score"
+    ],
+    [
+     0.829,
+     "is"
+    ],
+    [
+     1.005,
+     "per"
+    ],
+    [
+     1.231,
+     "test,"
+    ],
+    [
+     1.507,
+     "not"
+    ],
+    [
+     1.734,
+     "per"
+    ],
+    [
+     1.96,
+     "part."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.wav",
+   "who": "APPA",
+   "text": "Then I will retake until I get seven.",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.299,
+     "I"
+    ],
+    [
+     0.435,
+     "will"
+    ],
+    [
+     0.735,
+     "retake"
+    ],
+    [
+     1.143,
+     "until"
+    ],
+    [
+     1.497,
+     "I"
+    ],
+    [
+     1.633,
+     "get"
+    ],
+    [
+     1.878,
+     "seven."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.wav",
+   "who": "ARJUN",
+   "text": "Each retake costs a fee, Appa.",
+   "words": [
+    [
+     0.0,
+     "Each"
+    ],
+    [
+     0.316,
+     "retake"
+    ],
+    [
+     0.747,
+     "costs"
+    ],
+    [
+     1.12,
+     "a"
+    ],
+    [
+     1.263,
+     "fee,"
+    ],
+    [
+     1.522,
+     "Appa."
+    ]
+   ]
+  },
+  {
+   "file": "line_12.wav",
+   "who": "APPA",
+   "text": "Fee is also per part?",
+   "words": [
+    [
+     0.0,
+     "Fee"
+    ],
+    [
+     0.302,
+     "is"
+    ],
+    [
+     0.536,
+     "also"
+    ],
+    [
+     0.905,
+     "per"
+    ],
+    [
+     1.207,
+     "part?"
+    ]
+   ]
+  },
+  {
+   "file": "line_13.wav",
+   "who": "ARJUN",
+   "text": "Check the official test page before you pay.",
+   "words": [
+    [
+     0.0,
+     "Check"
+    ],
+    [
+     0.305,
+     "the"
+    ],
+    [
+     0.517,
+     "official"
+    ],
+    [
+     0.963,
+     "test"
+    ],
+    [
+     1.221,
+     "page"
+    ],
+    [
+     1.48,
+     "before"
+    ],
+    [
+     1.832,
+     "you"
+    ],
+    [
+     2.044,
+     "pay."
+    ]
+   ]
+  }
+ ],
+ "laughs": []
+}

@@ -1,0 +1,99 @@
+{
+ "slug": "loan_minutes",
+ "title": "Loan in Five Minutes",
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "voices": {
+  "AGENT": {
+   "id": "N2lVS1w4EtoT3dr4eOWO",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.55,
+    "speed": 1.05
+   }
+  },
+  "AMMA": {
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.4,
+    "speed": 0.98
+   }
+  },
+  "ARJUN": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "speed": 1.05
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "AGENT",
+   "text": "Education loan approved in five minutes!"
+  },
+  {
+   "who": "AMMA",
+   "text": "Five minutes? Who checked the bank?"
+  },
+  {
+   "who": "AGENT",
+   "text": "The bank is my friend."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Which bank?"
+  },
+  {
+   "who": "AGENT",
+   "text": "The one in my WhatsApp group."
+  },
+  {
+   "who": "AMMA",
+   "text": "What is the interest rate?"
+  },
+  {
+   "who": "AGENT",
+   "text": "Very soft. Like a cushion."
+  },
+  {
+   "who": "AMMA",
+   "text": "A cushion with spikes, Arjun. Read the fine print."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Fine print is just the print, Amma."
+  },
+  {
+   "who": "AGENT",
+   "text": "Sign here. Here. And here. And one here for luck."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Amma, what is the total amount we repay?"
+  },
+  {
+   "who": "AGENT",
+   "text": "...The loan amount, plus the cushion."
+  },
+  {
+   "who": "AMMA",
+   "text": "Okay. We are going. The bank's official page first."
+  }
+ ],
+ "laughs": [
+  [
+   "AGENT",
+   "Ha ha ha ha ha!"
+  ],
+  [
+   "AMMA",
+   "Hahaha! Ha ha ha!"
+  ]
+ ]
+}

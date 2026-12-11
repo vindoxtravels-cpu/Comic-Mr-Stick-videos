@@ -1,0 +1,504 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "RAHUL",
+   "text": "Bhaiya, Koramangala to airport. Two hundred rupees?",
+   "words": [
+    [
+     0.0,
+     "Bhaiya,"
+    ],
+    [
+     0.488,
+     "Koramangala"
+    ],
+    [
+     1.068,
+     "to"
+    ],
+    [
+     1.184,
+     "airport."
+    ],
+    [
+     2.09,
+     "Two"
+    ],
+    [
+     2.299,
+     "hundred"
+    ],
+    [
+     2.543,
+     "rupees?"
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "ANNA",
+   "text": "Sir, two hundred? Even my meter will not start for that.",
+   "words": [
+    [
+     0.0,
+     "Sir,"
+    ],
+    [
+     0.639,
+     "two"
+    ],
+    [
+     0.859,
+     "hundred?"
+    ],
+    [
+     1.707,
+     "Even"
+    ],
+    [
+     2.009,
+     "my"
+    ],
+    [
+     2.218,
+     "meter"
+    ],
+    [
+     2.531,
+     "will"
+    ],
+    [
+     2.728,
+     "not"
+    ],
+    [
+     2.902,
+     "start"
+    ],
+    [
+     3.228,
+     "for"
+    ],
+    [
+     3.379,
+     "that."
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "RAHUL",
+   "text": "Fine. I am moving abroad anyway. No more bargaining!",
+   "words": [
+    [
+     0.0,
+     "Fine."
+    ],
+    [
+     0.511,
+     "I"
+    ],
+    [
+     0.65,
+     "am"
+    ],
+    [
+     0.789,
+     "moving"
+    ],
+    [
+     1.045,
+     "abroad"
+    ],
+    [
+     1.37,
+     "anyway."
+    ],
+    [
+     1.939,
+     "No"
+    ],
+    [
+     2.113,
+     "more"
+    ],
+    [
+     2.287,
+     "bargaining!"
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "ANNA",
+   "text": "Visa documents ready, sir?",
+   "words": [
+    [
+     0.0,
+     "Visa"
+    ],
+    [
+     0.395,
+     "documents"
+    ],
+    [
+     0.871,
+     "ready,"
+    ],
+    [
+     1.115,
+     "sir?"
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "RAHUL",
+   "text": "Of course! Bank statement, S O P, and my biryani bill.",
+   "words": [
+    [
+     0.0,
+     "Of"
+    ],
+    [
+     0.197,
+     "course!"
+    ],
+    [
+     0.998,
+     "Bank"
+    ],
+    [
+     1.277,
+     "statement,"
+    ],
+    [
+     1.753,
+     "S"
+    ],
+    [
+     1.997,
+     "O"
+    ],
+    [
+     2.113,
+     "P,"
+    ],
+    [
+     2.438,
+     "and"
+    ],
+    [
+     2.577,
+     "my"
+    ],
+    [
+     2.717,
+     "biryani"
+    ],
+    [
+     3.146,
+     "bill."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "ANNA",
+   "text": "Sir. Biryani bill is not a financial document.",
+   "words": [
+    [
+     0.0,
+     "Sir."
+    ],
+    [
+     0.766,
+     "Biryani"
+    ],
+    [
+     1.265,
+     "bill"
+    ],
+    [
+     1.556,
+     "is"
+    ],
+    [
+     1.718,
+     "not"
+    ],
+    [
+     1.904,
+     "a"
+    ],
+    [
+     1.974,
+     "financial"
+    ],
+    [
+     2.508,
+     "document."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "RAHUL",
+   "text": "But it shows the total paid. Very strong finances.",
+   "words": [
+    [
+     0.0,
+     "But"
+    ],
+    [
+     0.221,
+     "it"
+    ],
+    [
+     0.325,
+     "shows"
+    ],
+    [
+     0.673,
+     "the"
+    ],
+    [
+     0.813,
+     "total"
+    ],
+    [
+     1.138,
+     "paid."
+    ],
+    [
+     2.206,
+     "Very"
+    ],
+    [
+     2.519,
+     "strong"
+    ],
+    [
+     2.902,
+     "finances."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "ANNA",
+   "text": "Sir, even my meter is better organised than your file.",
+   "words": [
+    [
+     0.0,
+     "Sir,"
+    ],
+    [
+     0.731,
+     "even"
+    ],
+    [
+     1.022,
+     "my"
+    ],
+    [
+     1.219,
+     "meter"
+    ],
+    [
+     1.533,
+     "is"
+    ],
+    [
+     1.672,
+     "better"
+    ],
+    [
+     1.997,
+     "organised"
+    ],
+    [
+     2.566,
+     "than"
+    ],
+    [
+     2.728,
+     "your"
+    ],
+    [
+     2.961,
+     "file."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "RAHUL",
+   "text": "Then who will help me?",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.267,
+     "who"
+    ],
+    [
+     0.453,
+     "will"
+    ],
+    [
+     0.673,
+     "help"
+    ],
+    [
+     0.929,
+     "me?"
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "ANNA",
+   "text": "V Visas. Step by step. No bargaining needed.",
+   "words": [
+    [
+     0.0,
+     "V"
+    ],
+    [
+     0.29,
+     "Visas."
+    ],
+    [
+     1.358,
+     "Step"
+    ],
+    [
+     1.672,
+     "by"
+    ],
+    [
+     1.858,
+     "step."
+    ],
+    [
+     2.891,
+     "No"
+    ],
+    [
+     3.146,
+     "bargaining"
+    ],
+    [
+     3.704,
+     "needed."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "RAHUL",
+   "text": "Bhaiya... so now airport for two hundred?",
+   "words": [
+    [
+     0.0,
+     "Bhaiya..."
+    ],
+    [
+     0.766,
+     "so"
+    ],
+    [
+     0.952,
+     "now"
+    ],
+    [
+     1.115,
+     "airport"
+    ],
+    [
+     1.498,
+     "for"
+    ],
+    [
+     1.614,
+     "two"
+    ],
+    [
+     1.788,
+     "hundred?"
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "ANNA",
+   "text": "No.",
+   "words": [
+    [
+     0.0,
+     "No."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "RAHUL",
+   "text": "Ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.4,
+     "ha"
+    ],
+    [
+     0.907,
+     "ha"
+    ],
+    [
+     1.32,
+     "ha"
+    ],
+    [
+     1.44,
+     "ha"
+    ],
+    [
+     1.6,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "ANNA",
+   "text": "Hahaha! Ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hahaha!"
+    ],
+    [
+     1.733,
+     "Ha"
+    ],
+    [
+     2.08,
+     "ha"
+    ],
+    [
+     2.453,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

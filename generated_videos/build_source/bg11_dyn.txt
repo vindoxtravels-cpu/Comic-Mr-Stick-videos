@@ -1,0 +1,24 @@
+def dyn_bg(d,im,t):
+    if bg=="goragunte":
+        ph=t%6.0; col=[(230,40,40,255),(250,190,40,255),(40,200,80,255)]
+        lit=0 if ph<3.0 else (1 if ph<3.5 else 2)
+        for k,cy in enumerate((355,385,415)): d.ellipse([609,cy-11,631,cy+11],fill=col[k] if k==lit else (60,60,60,255),outline=BLACK,width=2)
+        x=-220+(W+440)*((t/7.0)%1.0)
+        d.rounded_rectangle([x,560,x+260,660],radius=14,fill=(40,140,70,255),outline=BLACK,width=4)
+        for wx in range(0,260,60): d.rectangle([x+wx+10,575,x+wx+50,605],fill=(190,230,240,255),outline=BLACK,width=2)
+    elif bg=="majestic":
+        x=(W+40)-((W+40)-190)*ease(min(1.0,t/4.0))
+        d.rounded_rectangle([x,500,x+360,650],radius=18,fill=(40,140,70,255),outline=BLACK,width=5)
+        for wx in range(0,360,90): d.rectangle([x+wx+14,520,x+wx+74,560],fill=(190,230,240,255),outline=BLACK,width=2)
+        d.rectangle([x+10,600,x+350,612],fill=(250,200,40,255))
+    elif bg=="kia":
+        px=-120+(W+240)*((t/8.0)%1.0)
+        d.polygon([(px-10,216),(px+30,216),(px-20,176),(px-40,176)],fill=(245,245,248,255),outline=BLACK)
+        d.polygon([(px-10,220),(px+25,220),(px-30,262),(px-50,262)],fill=(245,245,248,255),outline=BLACK)
+        d.ellipse([px-70,206,px+70,230],fill=(250,250,252,255),outline=BLACK,width=3)
+        d.polygon([(px+55,216),(px+70,216),(px+80,188),(px+66,188)],fill=(20,50,110,255),outline=BLACK)
+        d.line([(px-66,218),(px+62,218)],fill=(20,50,110,255),width=3)
+    elif bg=="mangalore":
+        for k in range(6):
+            x=((k*140+t*45)%(W+120))-60; y=560+(k%3)*48
+            d.arc([x-34,y-7,x+34,y+7],200,340,fill=WHITE,width=3)

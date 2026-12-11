@@ -1,0 +1,441 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "AGENT",
+   "text": "Education loan approved in five minutes!",
+   "words": [
+    [
+     0.0,
+     "Education"
+    ],
+    [
+     0.731,
+     "loan"
+    ],
+    [
+     1.057,
+     "approved"
+    ],
+    [
+     1.625,
+     "in"
+    ],
+    [
+     1.834,
+     "five"
+    ],
+    [
+     2.264,
+     "minutes!"
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "AMMA",
+   "text": "Five minutes? Who checked the bank?",
+   "words": [
+    [
+     0.0,
+     "Five"
+    ],
+    [
+     0.418,
+     "minutes?"
+    ],
+    [
+     1.022,
+     "Who"
+    ],
+    [
+     1.254,
+     "checked"
+    ],
+    [
+     1.567,
+     "the"
+    ],
+    [
+     1.683,
+     "bank?"
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "AGENT",
+   "text": "The bank is my friend.",
+   "words": [
+    [
+     0.0,
+     "The"
+    ],
+    [
+     0.232,
+     "bank"
+    ],
+    [
+     0.522,
+     "is"
+    ],
+    [
+     0.685,
+     "my"
+    ],
+    [
+     0.952,
+     "friend."
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "ARJUN",
+   "text": "Which bank?",
+   "words": [
+    [
+     0.0,
+     "Which"
+    ],
+    [
+     0.29,
+     "bank?"
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "AGENT",
+   "text": "The one in my WhatsApp group.",
+   "words": [
+    [
+     0.0,
+     "The"
+    ],
+    [
+     0.244,
+     "one"
+    ],
+    [
+     0.453,
+     "in"
+    ],
+    [
+     0.557,
+     "my"
+    ],
+    [
+     0.743,
+     "WhatsApp"
+    ],
+    [
+     1.254,
+     "group."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "AMMA",
+   "text": "What is the interest rate?",
+   "words": [
+    [
+     0.0,
+     "What"
+    ],
+    [
+     0.255,
+     "is"
+    ],
+    [
+     0.383,
+     "the"
+    ],
+    [
+     0.511,
+     "interest"
+    ],
+    [
+     0.871,
+     "rate?"
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "AGENT",
+   "text": "Very soft. Like a cushion.",
+   "words": [
+    [
+     0.0,
+     "Very"
+    ],
+    [
+     0.383,
+     "soft."
+    ],
+    [
+     1.161,
+     "Like"
+    ],
+    [
+     1.382,
+     "a"
+    ],
+    [
+     1.463,
+     "cushion."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "AMMA",
+   "text": "A cushion with spikes, Arjun. Read the fine print.",
+   "words": [
+    [
+     0.0,
+     "A"
+    ],
+    [
+     0.163,
+     "cushion"
+    ],
+    [
+     0.488,
+     "with"
+    ],
+    [
+     0.639,
+     "spikes,"
+    ],
+    [
+     1.091,
+     "Arjun."
+    ],
+    [
+     1.881,
+     "Read"
+    ],
+    [
+     2.101,
+     "the"
+    ],
+    [
+     2.206,
+     "fine"
+    ],
+    [
+     2.508,
+     "print."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "ARJUN",
+   "text": "Fine print is just the print, Amma.",
+   "words": [
+    [
+     0.0,
+     "Fine"
+    ],
+    [
+     0.337,
+     "print"
+    ],
+    [
+     0.65,
+     "is"
+    ],
+    [
+     0.824,
+     "just"
+    ],
+    [
+     1.115,
+     "the"
+    ],
+    [
+     1.231,
+     "print,"
+    ],
+    [
+     1.556,
+     "Amma."
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "AGENT",
+   "text": "Sign here. Here. And here. And one here for luck.",
+   "words": [
+    [
+     0.0,
+     "Sign"
+    ],
+    [
+     0.406,
+     "here."
+    ],
+    [
+     0.894,
+     "Here."
+    ],
+    [
+     1.335,
+     "And"
+    ],
+    [
+     1.579,
+     "here."
+    ],
+    [
+     2.334,
+     "And"
+    ],
+    [
+     2.531,
+     "one"
+    ],
+    [
+     2.775,
+     "here"
+    ],
+    [
+     3.146,
+     "for"
+    ],
+    [
+     3.367,
+     "luck."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "ARJUN",
+   "text": "Amma, what is the total amount we repay?",
+   "words": [
+    [
+     0.0,
+     "Amma,"
+    ],
+    [
+     0.453,
+     "what"
+    ],
+    [
+     0.685,
+     "is"
+    ],
+    [
+     0.801,
+     "the"
+    ],
+    [
+     0.929,
+     "total"
+    ],
+    [
+     1.231,
+     "amount"
+    ],
+    [
+     1.533,
+     "we"
+    ],
+    [
+     1.695,
+     "repay?"
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "AGENT",
+   "text": "...The loan amount, plus the cushion.",
+   "words": [
+    [
+     0.0,
+     "...The"
+    ],
+    [
+     0.685,
+     "loan"
+    ],
+    [
+     0.998,
+     "amount,"
+    ],
+    [
+     1.509,
+     "plus"
+    ],
+    [
+     1.904,
+     "the"
+    ],
+    [
+     2.043,
+     "cushion."
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "AMMA",
+   "text": "Okay. We are going. The bank's official page first.",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.72,
+     "We"
+    ],
+    [
+     0.894,
+     "are"
+    ],
+    [
+     1.045,
+     "going."
+    ],
+    [
+     1.776,
+     "The"
+    ],
+    [
+     1.95,
+     "bank's"
+    ],
+    [
+     2.252,
+     "official"
+    ],
+    [
+     2.624,
+     "page"
+    ],
+    [
+     2.937,
+     "first."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  [
+   "AGENT",
+   "Ha ha ha ha ha!"
+  ],
+  [
+   "AMMA",
+   "Hahaha! Ha ha ha!"
+  ]
+ ]
+}

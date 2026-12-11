@@ -1,0 +1,78 @@
+{
+ "slug": "tiffin_proof",
+ "title": "Tiffin Proof",
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "voices": {
+  "APPA": {
+   "id": "pqHfZKP75CvOlQylNhV4",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.08
+   }
+  },
+  "WAITER": {
+   "id": "onwK4e9ZLuTAKqWW03F9",
+   "settings": {
+    "stability": 0.75,
+    "similarity_boost": 0.8,
+    "style": 0.0,
+    "speed": 0.93
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "APPA",
+   "text": "One biryani, one mango lassi, and my bank statement is ready!"
+  },
+  {
+   "who": "WAITER",
+   "text": "Sir, the bank statement is not a starter."
+  },
+  {
+   "who": "APPA",
+   "text": "It has twenty five lakh in it!"
+  },
+  {
+   "who": "WAITER",
+   "text": "Last month's, sir? Or this month's?"
+  },
+  {
+   "who": "APPA",
+   "text": "Both are fine, bhai!"
+  },
+  {
+   "who": "WAITER",
+   "text": "Sir, the bank wants to see the money for the whole study period, not one bill you paid this morning."
+  },
+  {
+   "who": "APPA",
+   "text": "My son will manage on this biryani!"
+  },
+  {
+   "who": "WAITER",
+   "text": "Dessert is only served with proof of funds, sir."
+  },
+  {
+   "who": "APPA",
+   "text": "Okay, okay. Bring the dessert, and print the statement properly."
+  },
+  {
+   "who": "WAITER",
+   "text": "Full statement, sir. Not a screenshot."
+  }
+ ],
+ "laughs": [
+  [
+   "APPA",
+   "Ha ha ha ha ha!"
+  ],
+  [
+   "WAITER",
+   "Hmm. Ha ha."
+  ]
+ ]
+}

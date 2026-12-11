@@ -1,0 +1,575 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "OFFICER",
+   "text": "Welcome to Sharma Overseas. One hundred percent guarantee.",
+   "words": [
+    [
+     0.0,
+     "Welcome"
+    ],
+    [
+     0.58,
+     "to"
+    ],
+    [
+     0.813,
+     "Sharma"
+    ],
+    [
+     1.405,
+     "Overseas."
+    ],
+    [
+     2.554,
+     "One"
+    ],
+    [
+     2.786,
+     "hundred"
+    ],
+    [
+     3.123,
+     "percent"
+    ],
+    [
+     3.576,
+     "guarantee."
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "AMMA",
+   "text": "Guarantee of what?",
+   "words": [
+    [
+     0.0,
+     "Guarantee"
+    ],
+    [
+     0.534,
+     "of"
+    ],
+    [
+     0.65,
+     "what?"
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "OFFICER",
+   "text": "Of everything. Except visa. Visa is the embassy's department.",
+   "words": [
+    [
+     0.0,
+     "Of"
+    ],
+    [
+     0.209,
+     "everything."
+    ],
+    [
+     0.917,
+     "Except"
+    ],
+    [
+     1.382,
+     "visa."
+    ],
+    [
+     2.218,
+     "Visa"
+    ],
+    [
+     2.717,
+     "is"
+    ],
+    [
+     2.937,
+     "the"
+    ],
+    [
+     3.1,
+     "embassy's"
+    ],
+    [
+     3.646,
+     "department."
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "AMMA",
+   "text": "Then what are we paying for?",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.232,
+     "what"
+    ],
+    [
+     0.348,
+     "are"
+    ],
+    [
+     0.453,
+     "we"
+    ],
+    [
+     0.557,
+     "paying"
+    ],
+    [
+     0.94,
+     "for?"
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "OFFICER",
+   "text": "Tea. And hope.",
+   "words": [
+    [
+     0.0,
+     "Tea."
+    ],
+    [
+     0.72,
+     "And"
+    ],
+    [
+     0.964,
+     "hope."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "ARJUN",
+   "text": "How much is the hope?",
+   "words": [
+    [
+     0.0,
+     "How"
+    ],
+    [
+     0.279,
+     "much"
+    ],
+    [
+     0.522,
+     "is"
+    ],
+    [
+     0.662,
+     "the"
+    ],
+    [
+     0.801,
+     "hope?"
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "OFFICER",
+   "text": "Two lakh. Tea is complimentary.",
+   "words": [
+    [
+     0.0,
+     "Two"
+    ],
+    [
+     0.418,
+     "lakh."
+    ],
+    [
+     1.219,
+     "Tea"
+    ],
+    [
+     1.521,
+     "is"
+    ],
+    [
+     1.683,
+     "complimentary."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "AMMA",
+   "text": "Tea is complimentary? Then I will stay for tea.",
+   "words": [
+    [
+     0.0,
+     "Tea"
+    ],
+    [
+     0.244,
+     "is"
+    ],
+    [
+     0.36,
+     "complimentary?"
+    ],
+    [
+     1.312,
+     "Then"
+    ],
+    [
+     1.521,
+     "I"
+    ],
+    [
+     1.591,
+     "will"
+    ],
+    [
+     1.776,
+     "stay"
+    ],
+    [
+     1.985,
+     "for"
+    ],
+    [
+     2.113,
+     "tea."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "OFFICER",
+   "text": "Madam, tea is complimentary after paying two lakh.",
+   "words": [
+    [
+     0.0,
+     "Madam,"
+    ],
+    [
+     0.766,
+     "tea"
+    ],
+    [
+     1.068,
+     "is"
+    ],
+    [
+     1.254,
+     "complimentary"
+    ],
+    [
+     2.055,
+     "after"
+    ],
+    [
+     2.357,
+     "paying"
+    ],
+    [
+     2.74,
+     "two"
+    ],
+    [
+     3.019,
+     "lakh."
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "AMMA",
+   "text": "So the tea costs two lakh.",
+   "words": [
+    [
+     0.0,
+     "So"
+    ],
+    [
+     0.197,
+     "the"
+    ],
+    [
+     0.313,
+     "tea"
+    ],
+    [
+     0.522,
+     "costs"
+    ],
+    [
+     0.836,
+     "two"
+    ],
+    [
+     1.045,
+     "lakh."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "OFFICER",
+   "text": "...Premium tea.",
+   "words": [
+    [
+     0.0,
+     "...Premium"
+    ],
+    [
+     0.778,
+     "tea."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "ARJUN",
+   "text": "Amma, the official website is free.",
+   "words": [
+    [
+     0.0,
+     "Amma,"
+    ],
+    [
+     0.499,
+     "the"
+    ],
+    [
+     0.65,
+     "official"
+    ],
+    [
+     1.057,
+     "website"
+    ],
+    [
+     1.521,
+     "is"
+    ],
+    [
+     1.649,
+     "free."
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "OFFICER",
+   "text": "Free website has no tea.",
+   "words": [
+    [
+     0.0,
+     "Free"
+    ],
+    [
+     0.302,
+     "website"
+    ],
+    [
+     0.824,
+     "has"
+    ],
+    [
+     1.068,
+     "no"
+    ],
+    [
+     1.289,
+     "tea."
+    ]
+   ]
+  },
+  {
+   "file": "line_13.mp3",
+   "who": "AMMA",
+   "text": "Arjun, we are going home. Sharma ji's son uses the website.",
+   "words": [
+    [
+     0.0,
+     "Arjun,"
+    ],
+    [
+     0.522,
+     "we"
+    ],
+    [
+     0.65,
+     "are"
+    ],
+    [
+     0.778,
+     "going"
+    ],
+    [
+     1.022,
+     "home."
+    ],
+    [
+     1.637,
+     "Sharma"
+    ],
+    [
+     1.962,
+     "ji's"
+    ],
+    [
+     2.183,
+     "son"
+    ],
+    [
+     2.461,
+     "uses"
+    ],
+    [
+     2.74,
+     "the"
+    ],
+    [
+     2.856,
+     "website."
+    ]
+   ]
+  },
+  {
+   "file": "line_14.mp3",
+   "who": "OFFICER",
+   "text": "Madam! One cup of tea?",
+   "words": [
+    [
+     0.0,
+     "Madam!"
+    ],
+    [
+     0.766,
+     "One"
+    ],
+    [
+     0.987,
+     "cup"
+    ],
+    [
+     1.184,
+     "of"
+    ],
+    [
+     1.312,
+     "tea?"
+    ]
+   ]
+  },
+  {
+   "file": "line_15.mp3",
+   "who": "AMMA",
+   "text": "Okay. One cup.",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.406,
+     "One"
+    ],
+    [
+     0.592,
+     "cup."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "ARJUN",
+   "text": "Ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.267,
+     "ha"
+    ],
+    [
+     0.56,
+     "ha"
+    ],
+    [
+     0.8,
+     "ha"
+    ],
+    [
+     1.067,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "OFFICER",
+   "text": "Hehehe! Ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hehehe!"
+    ],
+    [
+     1.6,
+     "Ha"
+    ],
+    [
+     1.92,
+     "ha"
+    ],
+    [
+     2.24,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_2.mp3",
+   "who": "AMMA",
+   "text": "Ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.16,
+     "ha"
+    ],
+    [
+     0.453,
+     "ha"
+    ],
+    [
+     0.747,
+     "ha"
+    ],
+    [
+     0.827,
+     "ha"
+    ],
+    [
+     0.96,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

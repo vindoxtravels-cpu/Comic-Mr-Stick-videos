@@ -1,0 +1,97 @@
+{
+ "slug": "auto_anna",
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "voices": {
+  "RAHUL": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.4,
+    "speed": 1.02
+   }
+  },
+  "ANNA": {
+   "id": "pqHfZKP75CvOlQylNhV4",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.08
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "RAHUL",
+   "text": "Bhaiya, Koramangala to airport. Two hundred rupees?",
+   "pause": 0.3
+  },
+  {
+   "who": "ANNA",
+   "text": "Sir, two hundred? Even my meter will not start for that.",
+   "pause": 0.35
+  },
+  {
+   "who": "RAHUL",
+   "text": "Fine. I am moving abroad anyway. No more bargaining!",
+   "pause": 0.35
+  },
+  {
+   "who": "ANNA",
+   "text": "Visa documents ready, sir?",
+   "pause": 0.3
+  },
+  {
+   "who": "RAHUL",
+   "text": "Of course! Bank statement, S O P, and my biryani bill.",
+   "pause": 0.45
+  },
+  {
+   "who": "ANNA",
+   "text": "Sir. Biryani bill is not a financial document.",
+   "pause": 0.45
+  },
+  {
+   "who": "RAHUL",
+   "text": "But it shows the total paid. Very strong finances.",
+   "pause": 0.5
+  },
+  {
+   "who": "ANNA",
+   "text": "Sir, even my meter is better organised than your file.",
+   "pause": 0.7
+  },
+  {
+   "who": "RAHUL",
+   "text": "Then who will help me?",
+   "pause": 0.4
+  },
+  {
+   "who": "ANNA",
+   "text": "V Visas. Step by step. No bargaining needed.",
+   "pause": 0.55
+  },
+  {
+   "who": "RAHUL",
+   "text": "Bhaiya... so now airport for two hundred?",
+   "pause": 0.6
+  },
+  {
+   "who": "ANNA",
+   "text": "No.",
+   "pause": 0.8
+  }
+ ],
+ "laughs": [
+  [
+   "RAHUL",
+   "Ha ha ha ha ha ha!"
+  ],
+  [
+   "ANNA",
+   "Hahaha! Ha ha ha!"
+  ]
+ ]
+}

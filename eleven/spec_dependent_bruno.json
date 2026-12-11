@@ -1,0 +1,99 @@
+{
+ "slug": "dependent_bruno",
+ "title": "Dependent Bruno",
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "voices": {
+  "AGENT": {
+   "id": "N2lVS1w4EtoT3dr4eOWO",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.55,
+    "speed": 1.05
+   }
+  },
+  "AMMA": {
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.4,
+    "speed": 0.98
+   }
+  },
+  "ARJUN": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "speed": 1.05
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "AGENT",
+   "text": "Dependents are welcome. Add everyone."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Everyone? Even Bruno?"
+  },
+  {
+   "who": "AGENT",
+   "text": "Who is Bruno?"
+  },
+  {
+   "who": "ARJUN",
+   "text": "Our dog. He is very dependent on me."
+  },
+  {
+   "who": "AMMA",
+   "text": "Arjun, the dog is not a dependent."
+  },
+  {
+   "who": "AGENT",
+   "text": "Every dog is a dependent in spirit."
+  },
+  {
+   "who": "AMMA",
+   "text": "The embassy list has people. Not dogs."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Then I will put Bruno in the cover letter."
+  },
+  {
+   "who": "AGENT",
+   "text": "Bruno writes a very strong cover letter."
+  },
+  {
+   "who": "AMMA",
+   "text": "Read the official list of dependents. Only that."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Okay. Bruno will wait outside."
+  },
+  {
+   "who": "AMMA",
+   "text": "Good. Bruno and the official list, separately."
+  },
+  {
+   "who": "AGENT",
+   "text": "Sign here. And one for Bruno."
+  }
+ ],
+ "laughs": [
+  [
+   "AGENT",
+   "Hehehe! Ha ha!"
+  ],
+  [
+   "ARJUN",
+   "Ha ha ha ha ha!"
+  ]
+ ]
+}

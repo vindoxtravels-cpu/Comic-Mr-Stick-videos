@@ -1,0 +1,495 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "KIRAN",
+   "text": "Today's lesson: what a study visa officer really wants to hear.",
+   "words": [
+    [
+     0.0,
+     "Today's"
+    ],
+    [
+     0.557,
+     "lesson:"
+    ],
+    [
+     1.393,
+     "what"
+    ],
+    [
+     1.637,
+     "a"
+    ],
+    [
+     1.73,
+     "study"
+    ],
+    [
+     2.136,
+     "visa"
+    ],
+    [
+     2.508,
+     "officer"
+    ],
+    [
+     3.053,
+     "really"
+    ],
+    [
+     3.39,
+     "wants"
+    ],
+    [
+     3.68,
+     "to"
+    ],
+    [
+     3.855,
+     "hear."
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "ARJUN",
+   "text": "Sir, I want to go abroad for studies!",
+   "words": [
+    [
+     0.0,
+     "Sir,"
+    ],
+    [
+     0.29,
+     "I"
+    ],
+    [
+     0.372,
+     "want"
+    ],
+    [
+     0.511,
+     "to"
+    ],
+    [
+     0.592,
+     "go"
+    ],
+    [
+     0.731,
+     "abroad"
+    ],
+    [
+     1.196,
+     "for"
+    ],
+    [
+     1.358,
+     "studies!"
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "KIRAN",
+   "text": "Good. What will you study?",
+   "words": [
+    [
+     0.0,
+     "Good."
+    ],
+    [
+     0.731,
+     "What"
+    ],
+    [
+     0.94,
+     "will"
+    ],
+    [
+     1.126,
+     "you"
+    ],
+    [
+     1.277,
+     "study?"
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "ARJUN",
+   "text": "Whatever has a visa, sir.",
+   "words": [
+    [
+     0.0,
+     "Whatever"
+    ],
+    [
+     0.43,
+     "has"
+    ],
+    [
+     0.604,
+     "a"
+    ],
+    [
+     0.685,
+     "visa,"
+    ],
+    [
+     1.045,
+     "sir."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "PRIYA",
+   "text": "Sir, Ravi's grades are two point one, but his Instagram has ten thousand followers.",
+   "words": [
+    [
+     0.0,
+     "Sir,"
+    ],
+    [
+     0.592,
+     "Ravi's"
+    ],
+    [
+     0.964,
+     "grades"
+    ],
+    [
+     1.254,
+     "are"
+    ],
+    [
+     1.393,
+     "two"
+    ],
+    [
+     1.625,
+     "point"
+    ],
+    [
+     1.916,
+     "one,"
+    ],
+    [
+     2.473,
+     "but"
+    ],
+    [
+     2.647,
+     "his"
+    ],
+    [
+     2.798,
+     "Instagram"
+    ],
+    [
+     3.286,
+     "has"
+    ],
+    [
+     3.483,
+     "ten"
+    ],
+    [
+     3.75,
+     "thousand"
+    ],
+    [
+     4.156,
+     "followers."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "ARJUN",
+   "text": "That's influencer ROI, Priya!",
+   "words": [
+    [
+     0.0,
+     "That's"
+    ],
+    [
+     0.383,
+     "influencer"
+    ],
+    [
+     1.033,
+     "ROI,"
+    ],
+    [
+     1.521,
+     "Priya!"
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "KIRAN",
+   "text": "The officer will not ask about your followers. He will ask why this course, and how you will pay for it.",
+   "words": [
+    [
+     0.0,
+     "The"
+    ],
+    [
+     0.255,
+     "officer"
+    ],
+    [
+     0.72,
+     "will"
+    ],
+    [
+     0.929,
+     "not"
+    ],
+    [
+     1.126,
+     "ask"
+    ],
+    [
+     1.428,
+     "about"
+    ],
+    [
+     1.741,
+     "your"
+    ],
+    [
+     1.985,
+     "followers."
+    ],
+    [
+     2.984,
+     "He"
+    ],
+    [
+     3.123,
+     "will"
+    ],
+    [
+     3.32,
+     "ask"
+    ],
+    [
+     3.587,
+     "why"
+    ],
+    [
+     3.878,
+     "this"
+    ],
+    [
+     4.098,
+     "course,"
+    ],
+    [
+     4.54,
+     "and"
+    ],
+    [
+     4.818,
+     "how"
+    ],
+    [
+     5.12,
+     "you"
+    ],
+    [
+     5.236,
+     "will"
+    ],
+    [
+     5.422,
+     "pay"
+    ],
+    [
+     5.642,
+     "for"
+    ],
+    [
+     5.875,
+     "it."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "ARJUN",
+   "text": "Then I'll say I love learning.",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.221,
+     "I'll"
+    ],
+    [
+     0.372,
+     "say"
+    ],
+    [
+     0.546,
+     "I"
+    ],
+    [
+     0.673,
+     "love"
+    ],
+    [
+     0.929,
+     "learning."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "KIRAN",
+   "text": "Good. Now name one subject you have actually studied.",
+   "words": [
+    [
+     0.0,
+     "Good."
+    ],
+    [
+     0.801,
+     "Now"
+    ],
+    [
+     1.242,
+     "name"
+    ],
+    [
+     1.533,
+     "one"
+    ],
+    [
+     1.776,
+     "subject"
+    ],
+    [
+     2.252,
+     "you"
+    ],
+    [
+     2.392,
+     "have"
+    ],
+    [
+     2.554,
+     "actually"
+    ],
+    [
+     2.972,
+     "studied."
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "ARJUN",
+   "text": "Umm... can I say chalk?",
+   "words": [
+    [
+     0.0,
+     "Umm..."
+    ],
+    [
+     0.708,
+     "can"
+    ],
+    [
+     0.882,
+     "I"
+    ],
+    [
+     0.964,
+     "say"
+    ],
+    [
+     1.161,
+     "chalk?"
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "KIRAN",
+   "text": "Plan the course before the flight. Check your options at vvisa dot in.",
+   "words": [
+    [
+     0.0,
+     "Plan"
+    ],
+    [
+     0.348,
+     "the"
+    ],
+    [
+     0.476,
+     "course"
+    ],
+    [
+     0.929,
+     "before"
+    ],
+    [
+     1.358,
+     "the"
+    ],
+    [
+     1.486,
+     "flight."
+    ],
+    [
+     2.299,
+     "Check"
+    ],
+    [
+     2.577,
+     "your"
+    ],
+    [
+     2.775,
+     "options"
+    ],
+    [
+     3.402,
+     "at"
+    ],
+    [
+     3.657,
+     "vvisa"
+    ],
+    [
+     4.667,
+     "dot"
+    ],
+    [
+     5.05,
+     "in."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  [
+   "ARJUN",
+   "Ha ha ha ha ha ha!"
+  ],
+  [
+   "KIRAN",
+   "Hehehe! Ha ha!"
+  ]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "appa_folder", "title": "Appa's Folder",
+ "model": "eleven_multilingual_v2", "laugh_model": "eleven_v3",
+ "voices": {
+  "OFFICER": {"id": "onwK4e9ZLuTAKqWW03F9", "settings": {"stability": 0.75, "similarity_boost": 0.8, "style": 0.0, "speed": 0.93}},
+  "APPA":    {"id": "pqHfZKP75CvOlQylNhV4", "settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.5, "speed": 1.08}},
+  "ARJUN":   {"id": "bIHbv24MWmeRgasZH58o", "settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3, "speed": 0.98}}
+ },
+ "lines": [
+  {"who":"OFFICER","text":"Good morning. Documents, please.","pause":0.3},
+  {"who":"APPA","text":"Ready, sir. Everything is ready.","pause":0.3},
+  {"who":"OFFICER","text":"Passport, admission letter, bank statement.","pause":0.3},
+  {"who":"APPA","text":"Also his L K G report card. First in rhymes.","pause":0.4},
+  {"who":"OFFICER","text":"I did not ask for that.","pause":0.3},
+  {"who":"APPA","text":"Vaccination card also. Very good vaccination.","pause":0.4},
+  {"who":"OFFICER","text":"Sir. Financial documents only.","pause":0.3},
+  {"who":"APPA","text":"Then you will need this. Electricity bill. Always paid on time.","pause":0.45},
+  {"who":"OFFICER","text":"Sir, that is a wedding invitation.","pause":0.45},
+  {"who":"APPA","text":"Cousin's wedding! Sixty sovereigns of gold is mentioned inside. Strong finances.","pause":0.6},
+  {"who":"OFFICER","text":"Sir, that is the gift list.","pause":0.4},
+  {"who":"APPA","text":"Then please tell me, sir. Which page is the problem?","pause":0.5},
+  {"who":"OFFICER","text":"The checklist is one page.","pause":0.7},
+  {"who":"APPA","text":"I know! Page one of two hundred and twelve.","pause":0.8},
+  {"who":"ARJUN","text":"Sir... he also brought the tiffin.","pause":0.5},
+  {"who":"OFFICER","text":"Next.","pause":0.5}
+ ],
+ "laughs": [["ARJUN","Ha ha ha ha ha ha!"],["OFFICER","Hahaha! Ha ha ha!"],["APPA","Ha ha ha ha ha ha ha!"]]
+}

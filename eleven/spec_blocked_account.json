@@ -1,0 +1,23 @@
+{
+ "slug": "blocked_account", "title": "Blocked Account",
+ "model": "eleven_multilingual_v2", "laugh_model": "eleven_v3",
+ "voices": {
+  "APPA":  {"id": "pqHfZKP75CvOlQylNhV4", "settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.5, "speed": 1.08}},
+  "MEERA": {"id": "XrExE9yKIg1WjnnlVkGX", "settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.5, "speed": 1.04}}
+ },
+ "lines": [
+  {"who":"APPA","text":"Meera, Germany wants money proof?"},
+  {"who":"MEERA","text":"Usually yes, through a blocked account."},
+  {"who":"APPA","text":"Blocked? Who blocked it? Did we do something?"},
+  {"who":"MEERA","text":"It's blocked by design. You deposit, and a fixed amount is released monthly."},
+  {"who":"APPA","text":"So my money is in jail."},
+  {"who":"MEERA","text":"More like a hostel."},
+  {"who":"APPA","text":"With monthly pocket money?"},
+  {"who":"MEERA","text":"Exactly."},
+  {"who":"APPA","text":"Then I'm the warden."},
+  {"who":"MEERA","text":"Please check the current amount on the official site. Rules change, Appa."},
+  {"who":"APPA","text":"Like your mother's WhatsApp status."},
+  {"who":"MEERA","text":"V Visas walks you through the current rules, step by step. No guessing."}
+ ],
+ "laughs": [["APPA", "Ha ha ha ha ha!"], ["MEERA", "Hahaha! Ha ha ha!"]]
+}

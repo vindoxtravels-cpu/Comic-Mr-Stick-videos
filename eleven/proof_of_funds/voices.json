@@ -1,0 +1,475 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "AMMA",
+   "text": "Arjun, the bank wants proof of funds.",
+   "words": [
+    [
+     0.0,
+     "Arjun,"
+    ],
+    [
+     0.778,
+     "the"
+    ],
+    [
+     0.94,
+     "bank"
+    ],
+    [
+     1.219,
+     "wants"
+    ],
+    [
+     1.498,
+     "proof"
+    ],
+    [
+     1.776,
+     "of"
+    ],
+    [
+     1.881,
+     "funds."
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "ARJUN",
+   "text": "Okay. I brought the proof, Amma.",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.476,
+     "I"
+    ],
+    [
+     0.604,
+     "brought"
+    ],
+    [
+     0.813,
+     "the"
+    ],
+    [
+     0.917,
+     "proof,"
+    ],
+    [
+     1.207,
+     "Amma."
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "AMMA",
+   "text": "Where is it?",
+   "words": [
+    [
+     0.0,
+     "Where"
+    ],
+    [
+     0.313,
+     "is"
+    ],
+    [
+     0.499,
+     "it?"
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "ARJUN",
+   "text": "Here. Cash. In the steel tiffin.",
+   "words": [
+    [
+     0.0,
+     "Here."
+    ],
+    [
+     0.522,
+     "Cash."
+    ],
+    [
+     0.975,
+     "In"
+    ],
+    [
+     1.126,
+     "the"
+    ],
+    [
+     1.219,
+     "steel"
+    ],
+    [
+     1.463,
+     "tiffin."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "AMMA",
+   "text": "Arjun! The bank wants statements, not lunch.",
+   "words": [
+    [
+     0.0,
+     "Arjun!"
+    ],
+    [
+     0.766,
+     "The"
+    ],
+    [
+     0.929,
+     "bank"
+    ],
+    [
+     1.161,
+     "wants"
+    ],
+    [
+     1.416,
+     "statements,"
+    ],
+    [
+     1.95,
+     "not"
+    ],
+    [
+     2.159,
+     "lunch."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "ARJUN",
+   "text": "Then a bigger tiffin. Larger proof.",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.232,
+     "a"
+    ],
+    [
+     0.337,
+     "bigger"
+    ],
+    [
+     0.65,
+     "tiffin."
+    ],
+    [
+     1.533,
+     "Larger"
+    ],
+    [
+     1.939,
+     "proof."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "AMMA",
+   "text": "The statement must be stamped by the bank.",
+   "words": [
+    [
+     0.0,
+     "The"
+    ],
+    [
+     0.197,
+     "statement"
+    ],
+    [
+     0.604,
+     "must"
+    ],
+    [
+     0.801,
+     "be"
+    ],
+    [
+     0.94,
+     "stamped"
+    ],
+    [
+     1.347,
+     "by"
+    ],
+    [
+     1.474,
+     "the"
+    ],
+    [
+     1.579,
+     "bank."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "ARJUN",
+   "text": "Okay. I will ask the bank nicely.",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.557,
+     "I"
+    ],
+    [
+     0.65,
+     "will"
+    ],
+    [
+     0.824,
+     "ask"
+    ],
+    [
+     0.998,
+     "the"
+    ],
+    [
+     1.103,
+     "bank"
+    ],
+    [
+     1.347,
+     "nicely."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "AMMA",
+   "text": "Ask the bank. Not the tiffin.",
+   "words": [
+    [
+     0.0,
+     "Ask"
+    ],
+    [
+     0.29,
+     "the"
+    ],
+    [
+     0.395,
+     "bank."
+    ],
+    [
+     0.848,
+     "Not"
+    ],
+    [
+     1.068,
+     "the"
+    ],
+    [
+     1.173,
+     "tiffin."
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "ARJUN",
+   "text": "Tiffin is very trustworthy, Amma.",
+   "words": [
+    [
+     0.0,
+     "Tiffin"
+    ],
+    [
+     0.36,
+     "is"
+    ],
+    [
+     0.499,
+     "very"
+    ],
+    [
+     0.801,
+     "trustworthy,"
+    ],
+    [
+     1.44,
+     "Amma."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "AMMA",
+   "text": "Tiffin is not a bank. Eat your roti.",
+   "words": [
+    [
+     0.0,
+     "Tiffin"
+    ],
+    [
+     0.43,
+     "is"
+    ],
+    [
+     0.557,
+     "not"
+    ],
+    [
+     0.743,
+     "a"
+    ],
+    [
+     0.801,
+     "bank."
+    ],
+    [
+     1.277,
+     "Eat"
+    ],
+    [
+     1.509,
+     "your"
+    ],
+    [
+     1.66,
+     "roti."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "ARJUN",
+   "text": "Then the roti will be my proof.",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.267,
+     "the"
+    ],
+    [
+     0.406,
+     "roti"
+    ],
+    [
+     0.743,
+     "will"
+    ],
+    [
+     0.917,
+     "be"
+    ],
+    [
+     1.033,
+     "my"
+    ],
+    [
+     1.207,
+     "proof."
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "AMMA",
+   "text": "Eat it. Then get the bank's statement.",
+   "words": [
+    [
+     0.0,
+     "Eat"
+    ],
+    [
+     0.325,
+     "it."
+    ],
+    [
+     0.662,
+     "Then"
+    ],
+    [
+     0.882,
+     "get"
+    ],
+    [
+     1.033,
+     "the"
+    ],
+    [
+     1.138,
+     "bank's"
+    ],
+    [
+     1.428,
+     "statement."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "ARJUN",
+   "text": "Ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.24,
+     "ha"
+    ],
+    [
+     0.64,
+     "ha"
+    ],
+    [
+     0.827,
+     "ha"
+    ],
+    [
+     1.013,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "AMMA",
+   "text": "Hehehe! Ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hehehe!"
+    ],
+    [
+     0.933,
+     "Ha"
+    ],
+    [
+     1.493,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

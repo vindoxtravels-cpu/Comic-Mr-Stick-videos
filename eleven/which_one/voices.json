@@ -1,0 +1,367 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "OFFICER",
+   "text": "Name?",
+   "words": [
+    [
+     0.0,
+     "Name?"
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "ARJUN",
+   "text": "Arjun Kumar.",
+   "words": [
+    [
+     0.0,
+     "Arjun"
+    ],
+    [
+     0.441,
+     "Kumar."
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "OFFICER",
+   "text": "Passport says Arjun Kumar S.",
+   "words": [
+    [
+     0.0,
+     "Passport"
+    ],
+    [
+     0.662,
+     "says"
+    ],
+    [
+     0.975,
+     "Arjun"
+    ],
+    [
+     1.324,
+     "Kumar"
+    ],
+    [
+     1.695,
+     "S."
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "ARJUN",
+   "text": "Yes.",
+   "words": [
+    [
+     0.0,
+     "Yes."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "OFFICER",
+   "text": "Bank statement says Arujn Kumar.",
+   "words": [
+    [
+     0.0,
+     "Bank"
+    ],
+    [
+     0.348,
+     "statement"
+    ],
+    [
+     0.813,
+     "says"
+    ],
+    [
+     1.242,
+     "Arujn"
+    ],
+    [
+     1.858,
+     "Kumar."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "ARJUN",
+   "text": "Typo, sir.",
+   "words": [
+    [
+     0.0,
+     "Typo,"
+    ],
+    [
+     0.43,
+     "sir."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "OFFICER",
+   "text": "Offer letter says A. Kumar.",
+   "words": [
+    [
+     0.0,
+     "Offer"
+    ],
+    [
+     0.337,
+     "letter"
+    ],
+    [
+     0.639,
+     "says"
+    ],
+    [
+     1.01,
+     "A."
+    ],
+    [
+     1.3,
+     "Kumar."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "ARJUN",
+   "text": "That's me.",
+   "words": [
+    [
+     0.0,
+     "That's"
+    ],
+    [
+     0.36,
+     "me."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "OFFICER",
+   "text": "Sponsor letter says Arjan Kumaar.",
+   "words": [
+    [
+     0.0,
+     "Sponsor"
+    ],
+    [
+     0.534,
+     "letter"
+    ],
+    [
+     0.789,
+     "says"
+    ],
+    [
+     1.126,
+     "Arjan"
+    ],
+    [
+     1.637,
+     "Kumaar."
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "ARJUN",
+   "text": "Also me.",
+   "words": [
+    [
+     0.0,
+     "Also"
+    ],
+    [
+     0.43,
+     "me."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "OFFICER",
+   "text": "Which one of you is applying?",
+   "words": [
+    [
+     0.0,
+     "Which"
+    ],
+    [
+     0.337,
+     "one"
+    ],
+    [
+     0.511,
+     "of"
+    ],
+    [
+     0.615,
+     "you"
+    ],
+    [
+     0.906,
+     "is"
+    ],
+    [
+     1.057,
+     "applying?"
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "ARJUN",
+   "text": "...All of us.",
+   "words": [
+    [
+     0.0,
+     "...All"
+    ],
+    [
+     0.337,
+     "of"
+    ],
+    [
+     0.453,
+     "us."
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "OFFICER",
+   "text": "Your name must match on every document. V Visas helps you check them before you apply.",
+   "words": [
+    [
+     0.0,
+     "Your"
+    ],
+    [
+     0.313,
+     "name"
+    ],
+    [
+     0.801,
+     "must"
+    ],
+    [
+     1.103,
+     "match"
+    ],
+    [
+     1.416,
+     "on"
+    ],
+    [
+     1.66,
+     "every"
+    ],
+    [
+     1.997,
+     "document."
+    ],
+    [
+     3.286,
+     "V"
+    ],
+    [
+     3.576,
+     "Visas"
+    ],
+    [
+     4.029,
+     "helps"
+    ],
+    [
+     4.249,
+     "you"
+    ],
+    [
+     4.389,
+     "check"
+    ],
+    [
+     4.667,
+     "them"
+    ],
+    [
+     4.957,
+     "before"
+    ],
+    [
+     5.341,
+     "you"
+    ],
+    [
+     5.492,
+     "apply."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "ARJUN",
+   "text": "Ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.24,
+     "ha"
+    ],
+    [
+     0.453,
+     "ha"
+    ],
+    [
+     0.64,
+     "ha"
+    ],
+    [
+     0.853,
+     "ha"
+    ],
+    [
+     1.093,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "OFFICER",
+   "text": "Hehehe! Ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hehehe!"
+    ],
+    [
+     1.173,
+     "Ha"
+    ],
+    [
+     1.547,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

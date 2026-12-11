@@ -1,0 +1,90 @@
+{
+ "slug": "originals_folder",
+ "title": "Originals Folder",
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "voices": {
+  "OFFICER": {
+   "id": "onwK4e9ZLuTAKqWW03F9",
+   "settings": {
+    "stability": 0.75,
+    "similarity_boost": 0.8,
+    "style": 0.0,
+    "speed": 0.93
+   }
+  },
+  "ARJUN": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "speed": 1.05
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "OFFICER",
+   "text": "Passport, please. The original."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Here is a photo of it."
+  },
+  {
+   "who": "OFFICER",
+   "text": "A photo of the passport?"
+  },
+  {
+   "who": "ARJUN",
+   "text": "Yes. Very clear. Good lighting."
+  },
+  {
+   "who": "OFFICER",
+   "text": "Photos are not originals, Arjun."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Then I will bring the original photo."
+  },
+  {
+   "who": "OFFICER",
+   "text": "There is no original photo."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Okay. Then a photo of a photo."
+  },
+  {
+   "who": "OFFICER",
+   "text": "Arjun. Keep originals in one folder."
+  },
+  {
+   "who": "ARJUN",
+   "text": "A folder for originals. Photos in another."
+  },
+  {
+   "who": "OFFICER",
+   "text": "And copies in a third. Then you are calm."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Calm is also on the checklist?"
+  },
+  {
+   "who": "OFFICER",
+   "text": "The only item on the list that is free."
+  }
+ ],
+ "laughs": [
+  [
+   "ARJUN",
+   "Ha ha ha ha ha!"
+  ],
+  [
+   "OFFICER",
+   "Hehehe! Ha ha!"
+  ]
+ ]
+}

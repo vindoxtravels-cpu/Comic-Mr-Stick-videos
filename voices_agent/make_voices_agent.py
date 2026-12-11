@@ -1,0 +1,59 @@
+"""Edge TTS voice-overs for Script 9 - The Agent's Trial. Run:  python3 make_voices_agent.py"""
+import asyncio, json, os, subprocess, sys
+try:
+    import edge_tts
+except ImportError:
+    subprocess.check_call([sys.executable, "-m", "pip", "install", "--user", "-q", "-U", "edge-tts"])
+    import edge_tts
+HERE = os.path.dirname(os.path.abspath(__file__))
+VOICES = {
+    "JUDGE":  ("en-GB-RyanNeural",    "-8%", "-10Hz"),
+    "RED":    ("en-IN-PrabhatNeural", "+4%", "+0Hz"),
+    "BLUE":   ("en-US-AndrewNeural",  "+6%", "+2Hz"),
+    "YELLOW": ("en-IN-NeerjaNeural",  "+4%", "+0Hz"),
+    "AGENT":  ("en-US-GuyNeural",     "+10%", "+0Hz"),
+}
+LINES = [
+    ("AGENT",  "Your Honour, I guarantee I am innocent."),
+    ("JUDGE",  "Nobody can guarantee that. Red shirt, your complaint?"),
+    ("RED",    "He guaranteed my visa. Hundred percent."),
+    ("AGENT",  "And I stand by it. Hundred percent of the fee was non refundable."),
+    ("JUDGE",  "Blue shirt?"),
+    ("BLUE",   "He said the embassy officer is his uncle."),
+    ("JUDGE",  "Which embassy?"),
+    ("AGENT",  "All of them. He is a very busy uncle."),
+    ("YELLOW", "He said results in two days. It has been two years."),
+    ("AGENT",  "I never said which two days."),
+    ("JUDGE",  "Mister Sharma. Any official proof?"),
+    ("AGENT",  "I have this badge."),
+    ("JUDGE",  "It says guarantee. In marker."),
+    ("AGENT",  "Permanent marker."),
+    ("JUDGE",  "Sentence. Thirty years. Of reading the official website."),
+    ("AGENT",  "Your Honour, that website says nothing is guaranteed!"),
+    ("JUDGE",  "Exactly."),
+]
+LAUGHS = [("RED", "Ha ha ha ha ha ha ha!"), ("BLUE", "Hahaha! Ha ha ha ha!"), ("YELLOW", "Ha ha ha ha ha ha!")]
+async def synth(key, who, text, out):
+    voice, rate, pitch = VOICES[who]
+    for attempt in range(3):
+        try:
+            try: c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
+            except TypeError: c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch)
+            words, audio = [], bytearray()
+            async for ch in c.stream():
+                if ch["type"] == "audio": audio += ch["data"]
+                elif ch["type"] == "WordBoundary": words.append([ch["offset"] / 1e7, ch["text"]])
+            open(out, "wb").write(audio); print("ok ", key, who, f"{len(words)} words")
+            return dict(file=os.path.basename(out), who=who, text=text, words=words)
+        except Exception as e:
+            print("retry", key, type(e).__name__, str(e)[:120]); await asyncio.sleep(1.5)
+    raise SystemExit("FAILED on " + key)
+async def main():
+    meta = {"lines": [], "laughs": []}
+    for i, (who, text) in enumerate(LINES):
+        meta["lines"].append(await synth(f"line_{i:02d}", who, text, os.path.join(HERE, f"line_{i:02d}.mp3")))
+    for i, (who, text) in enumerate(LAUGHS):
+        meta["laughs"].append(await synth(f"laugh_{i}", who, text, os.path.join(HERE, f"laugh_{i}.mp3")))
+    json.dump(meta, open(os.path.join(HERE, "voices.json"), "w"), indent=1)
+    print("\nDONE - tell Claude the voices are ready.")
+asyncio.run(main())

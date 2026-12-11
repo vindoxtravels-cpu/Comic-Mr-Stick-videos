@@ -1,0 +1,425 @@
+{
+ "lines": [
+  {
+   "file": "line_00.wav",
+   "who": "ARJUN",
+   "text": "Amma, I want a gap year before my visa.",
+   "words": [
+    [
+     0.0,
+     "Amma,"
+    ],
+    [
+     0.296,
+     "I"
+    ],
+    [
+     0.431,
+     "want"
+    ],
+    [
+     0.727,
+     "a"
+    ],
+    [
+     0.862,
+     "gap"
+    ],
+    [
+     1.104,
+     "year"
+    ],
+    [
+     1.4,
+     "before"
+    ],
+    [
+     1.804,
+     "my"
+    ],
+    [
+     1.993,
+     "visa."
+    ]
+   ]
+  },
+  {
+   "file": "line_01.wav",
+   "who": "AMMA",
+   "text": "Gap year? Doing what?",
+   "words": [
+    [
+     0.0,
+     "Gap"
+    ],
+    [
+     0.299,
+     "year?"
+    ],
+    [
+     0.665,
+     "Doing"
+    ],
+    [
+     1.097,
+     "what?"
+    ]
+   ]
+  },
+  {
+   "file": "line_02.wav",
+   "who": "ARJUN",
+   "text": "Nothing. Very productive nothing.",
+   "words": [
+    [
+     0.0,
+     "Nothing."
+    ],
+    [
+     0.442,
+     "Very"
+    ],
+    [
+     0.727,
+     "productive"
+    ],
+    [
+     1.325,
+     "nothing."
+    ]
+   ]
+  },
+  {
+   "file": "line_03.wav",
+   "who": "AMMA",
+   "text": "The embassy will ask what you did in that year.",
+   "words": [
+    [
+     0.0,
+     "The"
+    ],
+    [
+     0.196,
+     "embassy"
+    ],
+    [
+     0.567,
+     "will"
+    ],
+    [
+     0.807,
+     "ask"
+    ],
+    [
+     1.004,
+     "what"
+    ],
+    [
+     1.244,
+     "you"
+    ],
+    [
+     1.44,
+     "did"
+    ],
+    [
+     1.637,
+     "in"
+    ],
+    [
+     1.789,
+     "that"
+    ],
+    [
+     2.029,
+     "year."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.wav",
+   "who": "ARJUN",
+   "text": "I will say I was... resting.",
+   "words": [
+    [
+     0.0,
+     "I"
+    ],
+    [
+     0.15,
+     "will"
+    ],
+    [
+     0.481,
+     "say"
+    ],
+    [
+     0.751,
+     "I"
+    ],
+    [
+     0.901,
+     "was..."
+    ],
+    [
+     1.171,
+     "resting."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.wav",
+   "who": "AMMA",
+   "text": "Resting is not a document.",
+   "words": [
+    [
+     0.0,
+     "Resting"
+    ],
+    [
+     0.534,
+     "is"
+    ],
+    [
+     0.755,
+     "not"
+    ],
+    [
+     1.037,
+     "a"
+    ],
+    [
+     1.195,
+     "document."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.wav",
+   "who": "ARJUN",
+   "text": "Then I will bring a photo of me resting.",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.235,
+     "I"
+    ],
+    [
+     0.342,
+     "will"
+    ],
+    [
+     0.577,
+     "bring"
+    ],
+    [
+     0.855,
+     "a"
+    ],
+    [
+     0.962,
+     "photo"
+    ],
+    [
+     1.24,
+     "of"
+    ],
+    [
+     1.39,
+     "me"
+    ],
+    [
+     1.539,
+     "resting."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.wav",
+   "who": "AMMA",
+   "text": "Arjun. Read the official rules on study gaps.",
+   "words": [
+    [
+     0.0,
+     "Arjun."
+    ],
+    [
+     0.412,
+     "Read"
+    ],
+    [
+     0.76,
+     "the"
+    ],
+    [
+     1.045,
+     "official"
+    ],
+    [
+     1.646,
+     "rules"
+    ],
+    [
+     2.058,
+     "on"
+    ],
+    [
+     2.28,
+     "study"
+    ],
+    [
+     2.691,
+     "gaps."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.wav",
+   "who": "ARJUN",
+   "text": "A gap is also a rule?",
+   "words": [
+    [
+     0.0,
+     "A"
+    ],
+    [
+     0.142,
+     "gap"
+    ],
+    [
+     0.399,
+     "is"
+    ],
+    [
+     0.598,
+     "also"
+    ],
+    [
+     0.911,
+     "a"
+    ],
+    [
+     1.053,
+     "rule?"
+    ]
+   ]
+  },
+  {
+   "file": "line_09.wav",
+   "who": "AMMA",
+   "text": "Everything is a rule. Even your sleep.",
+   "words": [
+    [
+     0.0,
+     "Everything"
+    ],
+    [
+     0.646,
+     "is"
+    ],
+    [
+     0.843,
+     "a"
+    ],
+    [
+     0.983,
+     "rule."
+    ],
+    [
+     1.293,
+     "Even"
+    ],
+    [
+     1.602,
+     "your"
+    ],
+    [
+     1.911,
+     "sleep."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.wav",
+   "who": "ARJUN",
+   "text": "Then I will sleep according to the checklist.",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.236,
+     "I"
+    ],
+    [
+     0.343,
+     "will"
+    ],
+    [
+     0.579,
+     "sleep"
+    ],
+    [
+     0.858,
+     "according"
+    ],
+    [
+     1.309,
+     "to"
+    ],
+    [
+     1.459,
+     "the"
+    ],
+    [
+     1.652,
+     "checklist."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.wav",
+   "who": "AMMA",
+   "text": "Good. The checklist says, explain every gap honestly.",
+   "words": [
+    [
+     0.0,
+     "Good."
+    ],
+    [
+     0.344,
+     "The"
+    ],
+    [
+     0.625,
+     "checklist"
+    ],
+    [
+     1.282,
+     "says,"
+    ],
+    [
+     1.626,
+     "explain"
+    ],
+    [
+     2.157,
+     "every"
+    ],
+    [
+     2.564,
+     "gap"
+    ],
+    [
+     2.845,
+     "honestly."
+    ]
+   ]
+  }
+ ],
+ "laughs": []
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "which_one", "title": "Which One Are You?",
+ "model": "eleven_multilingual_v2", "laugh_model": "eleven_v3",
+ "voices": {
+  "OFFICER": {"id": "onwK4e9ZLuTAKqWW03F9", "settings": {"stability": 0.75, "similarity_boost": 0.8, "style": 0.0, "speed": 0.93}},
+  "ARJUN":   {"id": "bIHbv24MWmeRgasZH58o", "settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.45, "speed": 1.05}}
+ },
+ "lines": [
+  {"who":"OFFICER","text":"Name?"},
+  {"who":"ARJUN","text":"Arjun Kumar."},
+  {"who":"OFFICER","text":"Passport says Arjun Kumar S."},
+  {"who":"ARJUN","text":"Yes."},
+  {"who":"OFFICER","text":"Bank statement says Arujn Kumar."},
+  {"who":"ARJUN","text":"Typo, sir."},
+  {"who":"OFFICER","text":"Offer letter says A. Kumar."},
+  {"who":"ARJUN","text":"That's me."},
+  {"who":"OFFICER","text":"Sponsor letter says Arjan Kumaar."},
+  {"who":"ARJUN","text":"Also me."},
+  {"who":"OFFICER","text":"Which one of you is applying?"},
+  {"who":"ARJUN","text":"...All of us."},
+  {"who":"OFFICER","text":"Your name must match on every document. V Visas helps you check them before you apply."}
+ ],
+ "laughs": [["ARJUN", "Ha ha ha ha ha ha!"], ["OFFICER", "Hehehe! Ha ha!"]]
+}

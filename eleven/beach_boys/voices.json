@@ -1,0 +1,488 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "TEJA",
+   "text": "Bro, I am planning to study in Canada. Very easy plan.",
+   "words": [
+    [
+     0.0,
+     "Bro,"
+    ],
+    [
+     0.453,
+     "I"
+    ],
+    [
+     0.569,
+     "am"
+    ],
+    [
+     0.697,
+     "planning"
+    ],
+    [
+     1.01,
+     "to"
+    ],
+    [
+     1.091,
+     "study"
+    ],
+    [
+     1.358,
+     "in"
+    ],
+    [
+     1.463,
+     "Canada."
+    ],
+    [
+     1.997,
+     "Very"
+    ],
+    [
+     2.334,
+     "easy"
+    ],
+    [
+     2.577,
+     "plan."
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "KIRAN",
+   "text": "Tell me the plan.",
+   "words": [
+    [
+     0.0,
+     "Tell"
+    ],
+    [
+     0.325,
+     "me"
+    ],
+    [
+     0.464,
+     "the"
+    ],
+    [
+     0.604,
+     "plan."
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "TEJA",
+   "text": "Step one, sit on the beach. Step two, think. Step three, visa comes automatically.",
+   "words": [
+    [
+     0.0,
+     "Step"
+    ],
+    [
+     0.418,
+     "one,"
+    ],
+    [
+     0.766,
+     "sit"
+    ],
+    [
+     0.987,
+     "on"
+    ],
+    [
+     1.068,
+     "the"
+    ],
+    [
+     1.173,
+     "beach."
+    ],
+    [
+     1.718,
+     "Step"
+    ],
+    [
+     2.055,
+     "two,"
+    ],
+    [
+     2.566,
+     "think."
+    ],
+    [
+     3.413,
+     "Step"
+    ],
+    [
+     3.738,
+     "three,"
+    ],
+    [
+     4.412,
+     "visa"
+    ],
+    [
+     4.795,
+     "comes"
+    ],
+    [
+     5.062,
+     "automatically."
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "KIRAN",
+   "text": "Bro, this is my sandcastle. Solid foundation. And your plan is... that wave.",
+   "words": [
+    [
+     0.0,
+     "Bro,"
+    ],
+    [
+     0.546,
+     "this"
+    ],
+    [
+     0.778,
+     "is"
+    ],
+    [
+     0.94,
+     "my"
+    ],
+    [
+     1.161,
+     "sandcastle."
+    ],
+    [
+     2.438,
+     "Solid"
+    ],
+    [
+     2.926,
+     "foundation."
+    ],
+    [
+     4.052,
+     "And"
+    ],
+    [
+     4.249,
+     "your"
+    ],
+    [
+     4.493,
+     "plan"
+    ],
+    [
+     5.016,
+     "is..."
+    ],
+    [
+     5.898,
+     "that"
+    ],
+    [
+     6.211,
+     "wave."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "TEJA",
+   "text": "What wave?",
+   "words": [
+    [
+     0.0,
+     "What"
+    ],
+    [
+     0.29,
+     "wave?"
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "KIRAN",
+   "text": "That wave.",
+   "words": [
+    [
+     0.0,
+     "That"
+    ],
+    [
+     0.325,
+     "wave."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "TEJA",
+   "text": "Okay okay. What is the foundation for a visa?",
+   "words": [
+    [
+     0.0,
+     "Okay"
+    ],
+    [
+     0.348,
+     "okay."
+    ],
+    [
+     1.37,
+     "What"
+    ],
+    [
+     1.579,
+     "is"
+    ],
+    [
+     1.683,
+     "the"
+    ],
+    [
+     1.8,
+     "foundation"
+    ],
+    [
+     2.322,
+     "for"
+    ],
+    [
+     2.473,
+     "a"
+    ],
+    [
+     2.543,
+     "visa?"
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "KIRAN",
+   "text": "Right country, right university, right documents.",
+   "words": [
+    [
+     0.0,
+     "Right"
+    ],
+    [
+     0.406,
+     "country,"
+    ],
+    [
+     0.952,
+     "right"
+    ],
+    [
+     1.277,
+     "university,"
+    ],
+    [
+     2.02,
+     "right"
+    ],
+    [
+     2.368,
+     "documents."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "TEJA",
+   "text": "Who tells me all that?",
+   "words": [
+    [
+     0.0,
+     "Who"
+    ],
+    [
+     0.221,
+     "tells"
+    ],
+    [
+     0.453,
+     "me"
+    ],
+    [
+     0.546,
+     "all"
+    ],
+    [
+     0.697,
+     "that?"
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "KIRAN",
+   "text": "V Visas. Proper guidance, no guessing.",
+   "words": [
+    [
+     0.0,
+     "V"
+    ],
+    [
+     0.36,
+     "Visas."
+    ],
+    [
+     1.196,
+     "Proper"
+    ],
+    [
+     1.591,
+     "guidance,"
+    ],
+    [
+     2.159,
+     "no"
+    ],
+    [
+     2.357,
+     "guessing."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "TEJA",
+   "text": "Bro, a crab just took my coconut.",
+   "words": [
+    [
+     0.0,
+     "Bro,"
+    ],
+    [
+     0.313,
+     "a"
+    ],
+    [
+     0.406,
+     "crab"
+    ],
+    [
+     0.743,
+     "just"
+    ],
+    [
+     0.94,
+     "took"
+    ],
+    [
+     1.161,
+     "my"
+    ],
+    [
+     1.312,
+     "coconut."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "KIRAN",
+   "text": "Even the crab has a better plan.",
+   "words": [
+    [
+     0.0,
+     "Even"
+    ],
+    [
+     0.302,
+     "the"
+    ],
+    [
+     0.418,
+     "crab"
+    ],
+    [
+     0.848,
+     "has"
+    ],
+    [
+     1.057,
+     "a"
+    ],
+    [
+     1.126,
+     "better"
+    ],
+    [
+     1.428,
+     "plan."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "TEJA",
+   "text": "Ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.24,
+     "ha"
+    ],
+    [
+     0.48,
+     "ha"
+    ],
+    [
+     0.72,
+     "ha"
+    ],
+    [
+     0.96,
+     "ha"
+    ],
+    [
+     1.307,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "KIRAN",
+   "text": "Hahaha! Ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hahaha!"
+    ],
+    [
+     1.2,
+     "Ha"
+    ],
+    [
+     1.44,
+     "ha"
+    ],
+    [
+     1.733,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

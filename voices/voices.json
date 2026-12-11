@@ -1,0 +1,543 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "RED",
+   "text": "Judge, I only changed one thing.",
+   "words": [
+    [
+     0.098083,
+     "Judge"
+    ],
+    [
+     0.747125,
+     "I"
+    ],
+    [
+     1.023541,
+     "only"
+    ],
+    [
+     1.408166,
+     "changed"
+    ],
+    [
+     1.864916,
+     "one"
+    ],
+    [
+     2.189416,
+     "thing"
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "JUDGE",
+   "text": "Red shirt. What did you do?",
+   "words": [
+    [
+     0.1,
+     "Red"
+    ],
+    [
+     0.426083,
+     "shirt"
+    ],
+    [
+     1.925,
+     "What"
+    ],
+    [
+     2.169583,
+     "did"
+    ],
+    [
+     2.332625,
+     "you"
+    ],
+    [
+     2.468458,
+     "do"
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "RED",
+   "text": "I showed money that was not mine to show.",
+   "words": [
+    [
+     0.098083,
+     "I"
+    ],
+    [
+     0.254333,
+     "showed"
+    ],
+    [
+     0.614916,
+     "money"
+    ],
+    [
+     0.9995,
+     "that"
+    ],
+    [
+     1.275958,
+     "was"
+    ],
+    [
+     1.516333,
+     "not"
+    ],
+    [
+     1.804791,
+     "mine"
+    ],
+    [
+     2.129333,
+     "to"
+    ],
+    [
+     2.261541,
+     "show"
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "JUDGE",
+   "text": "Thirty years of reading source of funds rules.",
+   "words": [
+    [
+     0.1,
+     "Thirty"
+    ],
+    [
+     0.575541,
+     "years"
+    ],
+    [
+     1.010333,
+     "of"
+    ],
+    [
+     1.132625,
+     "reading"
+    ],
+    [
+     1.526625,
+     "source"
+    ],
+    [
+     1.893458,
+     "of"
+    ],
+    [
+     2.002166,
+     "funds"
+    ],
+    [
+     2.409791,
+     "rules"
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "BLUE",
+   "text": "I applied to six courses with no connection.",
+   "words": [
+    [
+     0.094333,
+     "I"
+    ],
+    [
+     0.21225,
+     "applied"
+    ],
+    [
+     0.55425,
+     "to"
+    ],
+    [
+     0.625,
+     "six"
+    ],
+    [
+     0.931583,
+     "courses"
+    ],
+    [
+     1.379708,
+     "with"
+    ],
+    [
+     1.521208,
+     "no"
+    ],
+    [
+     1.66275,
+     "connection"
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "JUDGE",
+   "text": "Thirty years of explaining your plan to a mirror.",
+   "words": [
+    [
+     0.1,
+     "Thirty"
+    ],
+    [
+     0.561958,
+     "years"
+    ],
+    [
+     0.955958,
+     "of"
+    ],
+    [
+     1.051083,
+     "explaining"
+    ],
+    [
+     1.567375,
+     "your"
+    ],
+    [
+     1.716833,
+     "plan"
+    ],
+    [
+     2.097291,
+     "to"
+    ],
+    [
+     2.273916,
+     "a"
+    ],
+    [
+     2.341833,
+     "mirror"
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "YELLOW",
+   "text": "I said I would work full time during studies.",
+   "words": [
+    [
+     0.1,
+     "I"
+    ],
+    [
+     0.364416,
+     "said"
+    ],
+    [
+     0.652875,
+     "I"
+    ],
+    [
+     0.773083,
+     "would"
+    ],
+    [
+     0.953375,
+     "work"
+    ],
+    [
+     1.229791,
+     "full"
+    ],
+    [
+     1.50625,
+     "time"
+    ],
+    [
+     1.83075,
+     "during"
+    ],
+    [
+     2.155291,
+     "studies"
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "JUDGE",
+   "text": "Thirty years of reading the work hours clause.",
+   "words": [
+    [
+     0.1,
+     "Thirty"
+    ],
+    [
+     0.561958,
+     "years"
+    ],
+    [
+     0.983166,
+     "of"
+    ],
+    [
+     1.091833,
+     "reading"
+    ],
+    [
+     1.458708,
+     "the"
+    ],
+    [
+     1.553791,
+     "work"
+    ],
+    [
+     1.920666,
+     "hours"
+    ],
+    [
+     2.233166,
+     "clause"
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "GREY",
+   "text": "I... did not read the checklist.",
+   "words": [
+    [
+     0.102083,
+     "I"
+    ],
+    [
+     0.727083,
+     "did"
+    ],
+    [
+     0.922416,
+     "not"
+    ],
+    [
+     1.221875,
+     "read"
+    ],
+    [
+     1.430208,
+     "the"
+    ],
+    [
+     1.521375,
+     "checklist"
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "JUDGE",
+   "text": "Thirty. Years. Of reading the checklist.",
+   "words": [
+    [
+     0.1,
+     "Thirty"
+    ],
+    [
+     1.639666,
+     "Years"
+    ],
+    [
+     3.242916,
+     "Of"
+    ],
+    [
+     3.4875,
+     "reading"
+    ],
+    [
+     3.867916,
+     "the"
+    ],
+    [
+     3.963041,
+     "checklist"
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "GREY",
+   "text": "That is the same sentence as everyone is.",
+   "words": [
+    [
+     0.102083,
+     "That"
+    ],
+    [
+     0.388541,
+     "is"
+    ],
+    [
+     0.51875,
+     "the"
+    ],
+    [
+     0.648958,
+     "same"
+    ],
+    [
+     0.9875,
+     "sentence"
+    ],
+    [
+     1.495333,
+     "as"
+    ],
+    [
+     1.690625,
+     "everyone"
+    ],
+    [
+     2.133333,
+     "is"
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "JUDGE",
+   "text": "Yes. Because it is the same answer.",
+   "words": [
+    [
+     0.1,
+     "Yes"
+    ],
+    [
+     1.666833,
+     "Because"
+    ],
+    [
+     1.979333,
+     "it"
+    ],
+    [
+     2.101625,
+     "is"
+    ],
+    [
+     2.210333,
+     "the"
+    ],
+    [
+     2.332625,
+     "same"
+    ],
+    [
+     2.631541,
+     "answer"
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "RED",
+   "text": "Ha ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.098083,
+     "Ha"
+    ],
+    [
+     0.314416,
+     "ha"
+    ],
+    [
+     0.494708,
+     "ha"
+    ],
+    [
+     0.687,
+     "ha"
+    ],
+    [
+     0.879333,
+     "ha"
+    ],
+    [
+     1.059625,
+     "ha"
+    ],
+    [
+     1.227875,
+     "ha"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "BLUE",
+   "text": "Hahaha! Ha ha ha ha!",
+   "words": [
+    [
+     0.106125,
+     "Hahaha"
+    ],
+    [
+     0.849041,
+     "Ha"
+    ],
+    [
+     0.955208,
+     "ha"
+    ],
+    [
+     1.073125,
+     "ha"
+    ],
+    [
+     1.214625,
+     "ha"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_2.mp3",
+   "who": "YELLOW",
+   "text": "Ha ha ha ha ha ha!",
+   "words": [
+    [
+     0.1,
+     "Ha"
+    ],
+    [
+     0.388458,
+     "ha"
+    ],
+    [
+     0.58075,
+     "ha"
+    ],
+    [
+     0.761041,
+     "ha"
+    ],
+    [
+     0.941333,
+     "ha"
+    ],
+    [
+     1.109625,
+     "ha"
+    ]
+   ]
+  }
+ ]
+}

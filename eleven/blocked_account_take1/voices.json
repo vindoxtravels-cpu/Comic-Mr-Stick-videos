@@ -1,0 +1,464 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "APPA",
+   "text": "Meera, Germany wants money proof?",
+   "words": [
+    [
+     0.0,
+     "Meera,"
+    ],
+    [
+     0.731,
+     "Germany"
+    ],
+    [
+     1.149,
+     "wants"
+    ],
+    [
+     1.44,
+     "money"
+    ],
+    [
+     1.707,
+     "proof?"
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "MEERA",
+   "text": "Usually yes, through a blocked account.",
+   "words": [
+    [
+     0.0,
+     "Usually"
+    ],
+    [
+     0.488,
+     "yes,"
+    ],
+    [
+     0.882,
+     "through"
+    ],
+    [
+     1.115,
+     "a"
+    ],
+    [
+     1.173,
+     "blocked"
+    ],
+    [
+     1.486,
+     "account."
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "APPA",
+   "text": "Blocked? Who blocked it? Did we do something?",
+   "words": [
+    [
+     0.0,
+     "Blocked?"
+    ],
+    [
+     0.639,
+     "Who"
+    ],
+    [
+     0.848,
+     "blocked"
+    ],
+    [
+     1.196,
+     "it?"
+    ],
+    [
+     1.556,
+     "Did"
+    ],
+    [
+     1.765,
+     "we"
+    ],
+    [
+     1.881,
+     "do"
+    ],
+    [
+     2.055,
+     "something?"
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "MEERA",
+   "text": "It's blocked by design. You deposit, and a fixed amount is released monthly.",
+   "words": [
+    [
+     0.0,
+     "It's"
+    ],
+    [
+     0.255,
+     "blocked"
+    ],
+    [
+     0.639,
+     "by"
+    ],
+    [
+     0.789,
+     "design."
+    ],
+    [
+     1.591,
+     "You"
+    ],
+    [
+     1.776,
+     "deposit,"
+    ],
+    [
+     2.485,
+     "and"
+    ],
+    [
+     2.682,
+     "a"
+    ],
+    [
+     2.775,
+     "fixed"
+    ],
+    [
+     3.065,
+     "amount"
+    ],
+    [
+     3.402,
+     "is"
+    ],
+    [
+     3.564,
+     "released"
+    ],
+    [
+     3.959,
+     "monthly."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "APPA",
+   "text": "So my money is in jail.",
+   "words": [
+    [
+     0.0,
+     "So"
+    ],
+    [
+     0.244,
+     "my"
+    ],
+    [
+     0.43,
+     "money"
+    ],
+    [
+     0.731,
+     "is"
+    ],
+    [
+     0.906,
+     "in"
+    ],
+    [
+     1.057,
+     "jail."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "MEERA",
+   "text": "More like a hostel.",
+   "words": [
+    [
+     0.0,
+     "More"
+    ],
+    [
+     0.29,
+     "like"
+    ],
+    [
+     0.476,
+     "a"
+    ],
+    [
+     0.569,
+     "hostel."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "APPA",
+   "text": "With monthly pocket money?",
+   "words": [
+    [
+     0.0,
+     "With"
+    ],
+    [
+     0.267,
+     "monthly"
+    ],
+    [
+     0.662,
+     "pocket"
+    ],
+    [
+     1.033,
+     "money?"
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "MEERA",
+   "text": "Exactly.",
+   "words": [
+    [
+     0.0,
+     "Exactly."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "APPA",
+   "text": "Then I'm the warden.",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.255,
+     "I'm"
+    ],
+    [
+     0.441,
+     "the"
+    ],
+    [
+     0.557,
+     "warden."
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "MEERA",
+   "text": "Please check the current amount on the official site. Rules change, Appa.",
+   "words": [
+    [
+     0.0,
+     "Please"
+    ],
+    [
+     0.43,
+     "check"
+    ],
+    [
+     0.697,
+     "the"
+    ],
+    [
+     0.801,
+     "current"
+    ],
+    [
+     1.126,
+     "amount"
+    ],
+    [
+     1.474,
+     "on"
+    ],
+    [
+     1.579,
+     "the"
+    ],
+    [
+     1.683,
+     "official"
+    ],
+    [
+     2.067,
+     "site."
+    ],
+    [
+     2.844,
+     "Rules"
+    ],
+    [
+     3.228,
+     "change,"
+    ],
+    [
+     3.669,
+     "Appa."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "APPA",
+   "text": "Like your mother's WhatsApp status.",
+   "words": [
+    [
+     0.0,
+     "Like"
+    ],
+    [
+     0.267,
+     "your"
+    ],
+    [
+     0.476,
+     "mother's"
+    ],
+    [
+     0.929,
+     "WhatsApp"
+    ],
+    [
+     1.498,
+     "status."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "MEERA",
+   "text": "V Visas walks you through the current rules, step by step. No guessing.",
+   "words": [
+    [
+     0.0,
+     "V"
+    ],
+    [
+     0.29,
+     "Visas"
+    ],
+    [
+     0.731,
+     "walks"
+    ],
+    [
+     1.022,
+     "you"
+    ],
+    [
+     1.138,
+     "through"
+    ],
+    [
+     1.358,
+     "the"
+    ],
+    [
+     1.451,
+     "current"
+    ],
+    [
+     1.776,
+     "rules,"
+    ],
+    [
+     2.31,
+     "step"
+    ],
+    [
+     2.624,
+     "by"
+    ],
+    [
+     2.786,
+     "step."
+    ],
+    [
+     3.483,
+     "No"
+    ],
+    [
+     3.715,
+     "guessing."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "APPA",
+   "text": "Ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.347,
+     "ha"
+    ],
+    [
+     0.88,
+     "ha"
+    ],
+    [
+     1.28,
+     "ha"
+    ],
+    [
+     1.6,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "MEERA",
+   "text": "Hahaha! Ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hahaha!"
+    ],
+    [
+     0.907,
+     "Ha"
+    ],
+    [
+     1.36,
+     "ha"
+    ],
+    [
+     1.627,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

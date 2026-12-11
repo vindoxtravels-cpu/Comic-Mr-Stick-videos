@@ -1,0 +1,507 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "APPA",
+   "text": "Arjun, page four is not signed.",
+   "words": [
+    [
+     0.0,
+     "Arjun,"
+    ],
+    [
+     0.755,
+     "page"
+    ],
+    [
+     1.091,
+     "four"
+    ],
+    [
+     1.416,
+     "is"
+    ],
+    [
+     1.591,
+     "not"
+    ],
+    [
+     1.811,
+     "signed."
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "ARJUN",
+   "text": "It is only one signature, Appa.",
+   "words": [
+    [
+     0.0,
+     "It"
+    ],
+    [
+     0.186,
+     "is"
+    ],
+    [
+     0.325,
+     "only"
+    ],
+    [
+     0.639,
+     "one"
+    ],
+    [
+     0.859,
+     "signature,"
+    ],
+    [
+     1.405,
+     "Appa."
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "APPA",
+   "text": "A form without a signature is a sad form.",
+   "words": [
+    [
+     0.0,
+     "A"
+    ],
+    [
+     0.174,
+     "form"
+    ],
+    [
+     0.441,
+     "without"
+    ],
+    [
+     0.766,
+     "a"
+    ],
+    [
+     0.848,
+     "signature"
+    ],
+    [
+     1.416,
+     "is"
+    ],
+    [
+     1.579,
+     "a"
+    ],
+    [
+     1.672,
+     "sad"
+    ],
+    [
+     2.02,
+     "form."
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "ARJUN",
+   "text": "Sad form. Can I sign it later?",
+   "words": [
+    [
+     0.0,
+     "Sad"
+    ],
+    [
+     0.313,
+     "form."
+    ],
+    [
+     0.569,
+     "Can"
+    ],
+    [
+     0.72,
+     "I"
+    ],
+    [
+     0.801,
+     "sign"
+    ],
+    [
+     0.987,
+     "it"
+    ],
+    [
+     1.057,
+     "later?"
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "APPA",
+   "text": "Later is for dinner. Signing is now.",
+   "words": [
+    [
+     0.0,
+     "Later"
+    ],
+    [
+     0.418,
+     "is"
+    ],
+    [
+     0.569,
+     "for"
+    ],
+    [
+     0.755,
+     "dinner."
+    ],
+    [
+     1.486,
+     "Signing"
+    ],
+    [
+     2.02,
+     "is"
+    ],
+    [
+     2.287,
+     "now."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "ARJUN",
+   "text": "Okay. I will sign with my best handwriting.",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.43,
+     "I"
+    ],
+    [
+     0.534,
+     "will"
+    ],
+    [
+     0.72,
+     "sign"
+    ],
+    [
+     0.94,
+     "with"
+    ],
+    [
+     1.08,
+     "my"
+    ],
+    [
+     1.207,
+     "best"
+    ],
+    [
+     1.451,
+     "handwriting."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "APPA",
+   "text": "Sentence: three years of reading checklists.",
+   "words": [
+    [
+     0.0,
+     "Sentence:"
+    ],
+    [
+     0.871,
+     "three"
+    ],
+    [
+     1.219,
+     "years"
+    ],
+    [
+     1.614,
+     "of"
+    ],
+    [
+     1.753,
+     "reading"
+    ],
+    [
+     2.09,
+     "checklists."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "ARJUN",
+   "text": "Three years? For one missing signature?",
+   "words": [
+    [
+     0.0,
+     "Three"
+    ],
+    [
+     0.348,
+     "years?"
+    ],
+    [
+     0.848,
+     "For"
+    ],
+    [
+     1.08,
+     "one"
+    ],
+    [
+     1.324,
+     "missing"
+    ],
+    [
+     1.625,
+     "signature?"
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "APPA",
+   "text": "Also, one year of checking every page twice.",
+   "words": [
+    [
+     0.0,
+     "Also,"
+    ],
+    [
+     0.708,
+     "one"
+    ],
+    [
+     0.964,
+     "year"
+    ],
+    [
+     1.231,
+     "of"
+    ],
+    [
+     1.358,
+     "checking"
+    ],
+    [
+     1.788,
+     "every"
+    ],
+    [
+     2.183,
+     "page"
+    ],
+    [
+     2.543,
+     "twice."
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "ARJUN",
+   "text": "Fine. I will check every page twice.",
+   "words": [
+    [
+     0.0,
+     "Fine."
+    ],
+    [
+     0.488,
+     "I"
+    ],
+    [
+     0.604,
+     "will"
+    ],
+    [
+     0.731,
+     "check"
+    ],
+    [
+     0.917,
+     "every"
+    ],
+    [
+     1.126,
+     "page"
+    ],
+    [
+     1.393,
+     "twice."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "APPA",
+   "text": "Check every page. The pigeon does not sign.",
+   "words": [
+    [
+     0.0,
+     "Check"
+    ],
+    [
+     0.313,
+     "every"
+    ],
+    [
+     0.546,
+     "page."
+    ],
+    [
+     1.219,
+     "The"
+    ],
+    [
+     1.382,
+     "pigeon"
+    ],
+    [
+     1.765,
+     "does"
+    ],
+    [
+     1.962,
+     "not"
+    ],
+    [
+     2.171,
+     "sign."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "ARJUN",
+   "text": "The pigeon does not sign, Appa.",
+   "words": [
+    [
+     0.0,
+     "The"
+    ],
+    [
+     0.209,
+     "pigeon"
+    ],
+    [
+     0.569,
+     "does"
+    ],
+    [
+     0.755,
+     "not"
+    ],
+    [
+     0.952,
+     "sign,"
+    ],
+    [
+     1.289,
+     "Appa."
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "APPA",
+   "text": "Correct. Sign. Then stay on the bench.",
+   "words": [
+    [
+     0.0,
+     "Correct."
+    ],
+    [
+     0.801,
+     "Sign."
+    ],
+    [
+     1.474,
+     "Then"
+    ],
+    [
+     1.707,
+     "stay"
+    ],
+    [
+     1.974,
+     "on"
+    ],
+    [
+     2.078,
+     "the"
+    ],
+    [
+     2.194,
+     "bench."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "ARJUN",
+   "text": "Ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.293,
+     "ha"
+    ],
+    [
+     0.613,
+     "ha"
+    ],
+    [
+     0.8,
+     "ha"
+    ],
+    [
+     1.147,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "APPA",
+   "text": "Hehehe! Ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hehehe!"
+    ],
+    [
+     0.853,
+     "Ha"
+    ],
+    [
+     1.333,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "OFFICER",
+   "text": "Passport, please. The original.",
+   "words": [
+    [
+     0.0,
+     "Passport,"
+    ],
+    [
+     0.731,
+     "please."
+    ],
+    [
+     1.533,
+     "The"
+    ],
+    [
+     1.718,
+     "original."
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "ARJUN",
+   "text": "Here is a photo of it.",
+   "words": [
+    [
+     0.0,
+     "Here"
+    ],
+    [
+     0.244,
+     "is"
+    ],
+    [
+     0.36,
+     "a"
+    ],
+    [
+     0.43,
+     "photo"
+    ],
+    [
+     0.813,
+     "of"
+    ],
+    [
+     0.952,
+     "it."
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "OFFICER",
+   "text": "A photo of the passport?",
+   "words": [
+    [
+     0.0,
+     "A"
+    ],
+    [
+     0.139,
+     "photo"
+    ],
+    [
+     0.511,
+     "of"
+    ],
+    [
+     0.604,
+     "the"
+    ],
+    [
+     0.708,
+     "passport?"
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "ARJUN",
+   "text": "Yes. Very clear. Good lighting.",
+   "words": [
+    [
+     0.0,
+     "Yes."
+    ],
+    [
+     0.418,
+     "Very"
+    ],
+    [
+     0.685,
+     "clear."
+    ],
+    [
+     0.964,
+     "Good"
+    ],
+    [
+     1.126,
+     "lighting."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "OFFICER",
+   "text": "Photos are not originals, Arjun.",
+   "words": [
+    [
+     0.0,
+     "Photos"
+    ],
+    [
+     0.731,
+     "are"
+    ],
+    [
+     0.917,
+     "not"
+    ],
+    [
+     1.091,
+     "originals,"
+    ],
+    [
+     1.637,
+     "Arjun."
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "ARJUN",
+   "text": "Then I will bring the original photo.",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.267,
+     "I"
+    ],
+    [
+     0.325,
+     "will"
+    ],
+    [
+     0.488,
+     "bring"
+    ],
+    [
+     0.685,
+     "the"
+    ],
+    [
+     0.801,
+     "original"
+    ],
+    [
+     1.231,
+     "photo."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "OFFICER",
+   "text": "There is no original photo.",
+   "words": [
+    [
+     0.0,
+     "There"
+    ],
+    [
+     0.267,
+     "is"
+    ],
+    [
+     0.406,
+     "no"
+    ],
+    [
+     0.673,
+     "original"
+    ],
+    [
+     1.149,
+     "photo."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "ARJUN",
+   "text": "Okay. Then a photo of a photo.",
+   "words": [
+    [
+     0.0,
+     "Okay."
+    ],
+    [
+     0.488,
+     "Then"
+    ],
+    [
+     0.697,
+     "a"
+    ],
+    [
+     0.778,
+     "photo"
+    ],
+    [
+     1.115,
+     "of"
+    ],
+    [
+     1.207,
+     "a"
+    ],
+    [
+     1.277,
+     "photo."
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "OFFICER",
+   "text": "Arjun. Keep originals in one folder.",
+   "words": [
+    [
+     0.0,
+     "Arjun."
+    ],
+    [
+     0.998,
+     "Keep"
+    ],
+    [
+     1.277,
+     "originals"
+    ],
+    [
+     1.985,
+     "in"
+    ],
+    [
+     2.229,
+     "one"
+    ],
+    [
+     2.461,
+     "folder."
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "ARJUN",
+   "text": "A folder for originals. Photos in another.",
+   "words": [
+    [
+     0.0,
+     "A"
+    ],
+    [
+     0.163,
+     "folder"
+    ],
+    [
+     0.476,
+     "for"
+    ],
+    [
+     0.639,
+     "originals."
+    ],
+    [
+     1.463,
+     "Photos"
+    ],
+    [
+     1.834,
+     "in"
+    ],
+    [
+     1.939,
+     "another."
+    ]
+   ]
+  },
+  {
+   "file": "line_10.mp3",
+   "who": "OFFICER",
+   "text": "And copies in a third. Then you are calm.",
+   "words": [
+    [
+     0.0,
+     "And"
+    ],
+    [
+     0.255,
+     "copies"
+    ],
+    [
+     0.685,
+     "in"
+    ],
+    [
+     0.801,
+     "a"
+    ],
+    [
+     0.894,
+     "third."
+    ],
+    [
+     1.823,
+     "Then"
+    ],
+    [
+     2.368,
+     "you"
+    ],
+    [
+     2.554,
+     "are"
+    ],
+    [
+     2.717,
+     "calm."
+    ]
+   ]
+  },
+  {
+   "file": "line_11.mp3",
+   "who": "ARJUN",
+   "text": "Calm is also on the checklist?",
+   "words": [
+    [
+     0.0,
+     "Calm"
+    ],
+    [
+     0.337,
+     "is"
+    ],
+    [
+     0.464,
+     "also"
+    ],
+    [
+     0.72,
+     "on"
+    ],
+    [
+     0.801,
+     "the"
+    ],
+    [
+     0.906,
+     "checklist?"
+    ]
+   ]
+  },
+  {
+   "file": "line_12.mp3",
+   "who": "OFFICER",
+   "text": "The only item on the list that is free.",
+   "words": [
+    [
+     0.0,
+     "The"
+    ],
+    [
+     0.279,
+     "only"
+    ],
+    [
+     0.755,
+     "item"
+    ],
+    [
+     1.161,
+     "on"
+    ],
+    [
+     1.3,
+     "the"
+    ],
+    [
+     1.428,
+     "list"
+    ],
+    [
+     2.009,
+     "that"
+    ],
+    [
+     2.241,
+     "is"
+    ],
+    [
+     2.426,
+     "free."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  {
+   "file": "laugh_0.mp3",
+   "who": "ARJUN",
+   "text": "Ha ha ha ha ha!",
+   "words": [
+    [
+     0.0,
+     "Ha"
+    ],
+    [
+     0.293,
+     "ha"
+    ],
+    [
+     0.64,
+     "ha"
+    ],
+    [
+     0.88,
+     "ha"
+    ],
+    [
+     1.173,
+     "ha!"
+    ]
+   ]
+  },
+  {
+   "file": "laugh_1.mp3",
+   "who": "OFFICER",
+   "text": "Hehehe! Ha ha!",
+   "words": [
+    [
+     0.0,
+     "Hehehe!"
+    ],
+    [
+     1.04,
+     "Ha"
+    ],
+    [
+     1.36,
+     "ha!"
+    ]
+   ]
+  }
+ ]
+}

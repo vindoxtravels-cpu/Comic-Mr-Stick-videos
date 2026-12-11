@@ -1,0 +1,420 @@
+{
+ "lines": [
+  {
+   "file": "line_00.mp3",
+   "who": "ARJUN",
+   "text": "Give me a visa slot! Give me a visa slot!",
+   "words": [
+    [
+     0.0,
+     "Give"
+    ],
+    [
+     0.255,
+     "me"
+    ],
+    [
+     0.36,
+     "a"
+    ],
+    [
+     0.43,
+     "visa"
+    ],
+    [
+     0.708,
+     "slot!"
+    ],
+    [
+     1.126,
+     "Give"
+    ],
+    [
+     1.312,
+     "me"
+    ],
+    [
+     1.405,
+     "a"
+    ],
+    [
+     1.463,
+     "visa"
+    ],
+    [
+     1.73,
+     "slot!"
+    ]
+   ]
+  },
+  {
+   "file": "line_01.mp3",
+   "who": "PRIYA",
+   "text": "Ravi, this is Vidhan Soudha. Nobody here gives visa slots.",
+   "words": [
+    [
+     0.0,
+     "Ravi,"
+    ],
+    [
+     0.546,
+     "this"
+    ],
+    [
+     0.766,
+     "is"
+    ],
+    [
+     0.906,
+     "Vidhan"
+    ],
+    [
+     1.254,
+     "Soudha."
+    ],
+    [
+     1.997,
+     "Nobody"
+    ],
+    [
+     2.403,
+     "here"
+    ],
+    [
+     2.612,
+     "gives"
+    ],
+    [
+     2.879,
+     "visa"
+    ],
+    [
+     3.158,
+     "slots."
+    ]
+   ]
+  },
+  {
+   "file": "line_02.mp3",
+   "who": "ARJUN",
+   "text": "Then where do I get one?",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.221,
+     "where"
+    ],
+    [
+     0.36,
+     "do"
+    ],
+    [
+     0.499,
+     "I"
+    ],
+    [
+     0.592,
+     "get"
+    ],
+    [
+     0.789,
+     "one?"
+    ]
+   ]
+  },
+  {
+   "file": "line_03.mp3",
+   "who": "POLICE",
+   "text": "Sir, this is a protest zone. The visa office is somewhere else.",
+   "words": [
+    [
+     0.0,
+     "Sir,"
+    ],
+    [
+     0.743,
+     "this"
+    ],
+    [
+     0.964,
+     "is"
+    ],
+    [
+     1.091,
+     "a"
+    ],
+    [
+     1.173,
+     "protest"
+    ],
+    [
+     1.683,
+     "zone."
+    ],
+    [
+     2.531,
+     "The"
+    ],
+    [
+     2.694,
+     "visa"
+    ],
+    [
+     3.077,
+     "office"
+    ],
+    [
+     3.495,
+     "is"
+    ],
+    [
+     3.704,
+     "somewhere"
+    ],
+    [
+     4.122,
+     "else."
+    ]
+   ]
+  },
+  {
+   "file": "line_04.mp3",
+   "who": "ARJUN",
+   "text": "Then I'll protest at the visa office!",
+   "words": [
+    [
+     0.0,
+     "Then"
+    ],
+    [
+     0.232,
+     "I'll"
+    ],
+    [
+     0.372,
+     "protest"
+    ],
+    [
+     0.836,
+     "at"
+    ],
+    [
+     0.929,
+     "the"
+    ],
+    [
+     1.033,
+     "visa"
+    ],
+    [
+     1.382,
+     "office!"
+    ]
+   ]
+  },
+  {
+   "file": "line_05.mp3",
+   "who": "PRIYA",
+   "text": "Ravi, book the slot online first.",
+   "words": [
+    [
+     0.0,
+     "Ravi,"
+    ],
+    [
+     0.522,
+     "book"
+    ],
+    [
+     0.743,
+     "the"
+    ],
+    [
+     0.848,
+     "slot"
+    ],
+    [
+     1.149,
+     "online"
+    ],
+    [
+     1.486,
+     "first."
+    ]
+   ]
+  },
+  {
+   "file": "line_06.mp3",
+   "who": "POLICE",
+   "text": "Sit calmly and bring your originals.",
+   "words": [
+    [
+     0.0,
+     "Sit"
+    ],
+    [
+     0.36,
+     "calmly"
+    ],
+    [
+     1.08,
+     "and"
+    ],
+    [
+     1.3,
+     "bring"
+    ],
+    [
+     1.591,
+     "your"
+    ],
+    [
+     1.811,
+     "originals."
+    ]
+   ]
+  },
+  {
+   "file": "line_07.mp3",
+   "who": "ARJUN",
+   "text": "Is that all?",
+   "words": [
+    [
+     0.0,
+     "Is"
+    ],
+    [
+     0.197,
+     "that"
+    ],
+    [
+     0.418,
+     "all?"
+    ]
+   ]
+  },
+  {
+   "file": "line_08.mp3",
+   "who": "POLICE",
+   "text": "And stop shouting. Officers hear that in every queue.",
+   "words": [
+    [
+     0.0,
+     "And"
+    ],
+    [
+     0.232,
+     "stop"
+    ],
+    [
+     0.569,
+     "shouting."
+    ],
+    [
+     1.614,
+     "Officers"
+    ],
+    [
+     2.125,
+     "hear"
+    ],
+    [
+     2.368,
+     "that"
+    ],
+    [
+     2.775,
+     "in"
+    ],
+    [
+     3.065,
+     "every"
+    ],
+    [
+     3.483,
+     "queue."
+    ]
+   ]
+  },
+  {
+   "file": "line_09.mp3",
+   "who": "PRIYA",
+   "text": "Get your slot on the official portal, then check your papers with vvisa dot in.",
+   "words": [
+    [
+     0.0,
+     "Get"
+    ],
+    [
+     0.255,
+     "your"
+    ],
+    [
+     0.418,
+     "slot"
+    ],
+    [
+     0.755,
+     "on"
+    ],
+    [
+     0.871,
+     "the"
+    ],
+    [
+     0.975,
+     "official"
+    ],
+    [
+     1.358,
+     "portal,"
+    ],
+    [
+     2.09,
+     "then"
+    ],
+    [
+     2.322,
+     "check"
+    ],
+    [
+     2.577,
+     "your"
+    ],
+    [
+     2.717,
+     "papers"
+    ],
+    [
+     3.123,
+     "with"
+    ],
+    [
+     3.309,
+     "vvisa"
+    ],
+    [
+     3.646,
+     "dot"
+    ],
+    [
+     3.901,
+     "in."
+    ]
+   ]
+  }
+ ],
+ "laughs": [
+  [
+   "ARJUN",
+   "Ha ha ha ha ha!"
+  ],
+  [
+   "POLICE",
+   "Hehehe! Ha ha!"
+  ]
+ ]
+}

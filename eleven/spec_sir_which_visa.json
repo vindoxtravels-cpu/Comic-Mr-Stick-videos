@@ -1,0 +1,91 @@
+{
+ "slug": "sir_which_visa",
+ "title": "Sir, Which Visa?",
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "voices": {
+  "KIRAN": {
+   "id": "N2lVS1w4EtoT3dr4eOWO",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.55,
+    "speed": 1.05
+   }
+  },
+  "ARJUN": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "speed": 1.05
+   }
+  },
+  "PRIYA": {
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.8,
+    "style": 0.6,
+    "speed": 1.1
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "KIRAN",
+   "text": "Today's lesson: what a study visa officer really wants to hear."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Sir, I want to go abroad for studies!"
+  },
+  {
+   "who": "KIRAN",
+   "text": "Good. What will you study?"
+  },
+  {
+   "who": "ARJUN",
+   "text": "Whatever has a visa, sir."
+  },
+  {
+   "who": "PRIYA",
+   "text": "Sir, Ravi's grades are two point one, but his Instagram has ten thousand followers."
+  },
+  {
+   "who": "ARJUN",
+   "text": "That's influencer ROI, Priya!"
+  },
+  {
+   "who": "KIRAN",
+   "text": "The officer will not ask about your followers. He will ask why this course, and how you will pay for it."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Then I'll say I love learning."
+  },
+  {
+   "who": "KIRAN",
+   "text": "Good. Now name one subject you have actually studied."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Umm... can I say chalk?"
+  },
+  {
+   "who": "KIRAN",
+   "text": "Plan the course before the flight. Check your options at vvisa dot in."
+  }
+ ],
+ "laughs": [
+  [
+   "ARJUN",
+   "Ha ha ha ha ha ha!"
+  ],
+  [
+   "KIRAN",
+   "Hehehe! Ha ha!"
+  ]
+ ]
+}

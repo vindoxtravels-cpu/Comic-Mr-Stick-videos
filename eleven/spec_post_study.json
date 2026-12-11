@@ -1,0 +1,86 @@
+{
+ "slug": "post_study",
+ "title": "Post Study Work",
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "voices": {
+  "OFFICER": {
+   "id": "onwK4e9ZLuTAKqWW03F9",
+   "settings": {
+    "stability": 0.75,
+    "similarity_boost": 0.8,
+    "style": 0.0,
+    "speed": 0.93
+   }
+  },
+  "ARJUN": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "speed": 1.05
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "ARJUN",
+   "text": "After my course, I will stay here forever."
+  },
+  {
+   "who": "OFFICER",
+   "text": "Post-study work has a time limit."
+  },
+  {
+   "who": "ARJUN",
+   "text": "How long? Forever minus one day?"
+  },
+  {
+   "who": "OFFICER",
+   "text": "It depends on the country and your course."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Then I will study the rules like I study for exams."
+  },
+  {
+   "who": "OFFICER",
+   "text": "Check the official immigration site. Not your cousin's group chat."
+  },
+  {
+   "who": "ARJUN",
+   "text": "My cousin says it's unlimited."
+  },
+  {
+   "who": "OFFICER",
+   "text": "Your cousin also says the canteen food is free."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Is it not free?"
+  },
+  {
+   "who": "OFFICER",
+   "text": "Arjun... sit. Read the official page."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Okay. Read. Then check. Then stay."
+  },
+  {
+   "who": "OFFICER",
+   "text": "Stay after you check, not before."
+  }
+ ],
+ "laughs": [
+  [
+   "ARJUN",
+   "Ha ha ha ha ha ha!"
+  ],
+  [
+   "OFFICER",
+   "Hehehe! Ha ha!"
+  ]
+ ]
+}

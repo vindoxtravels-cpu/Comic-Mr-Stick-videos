@@ -1,0 +1,90 @@
+{
+ "slug": "proof_of_funds",
+ "title": "Proof of Funds",
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "voices": {
+  "ARJUN": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "speed": 1.05
+   }
+  },
+  "AMMA": {
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.4,
+    "speed": 0.98
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "AMMA",
+   "text": "Arjun, the bank wants proof of funds."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Okay. I brought the proof, Amma."
+  },
+  {
+   "who": "AMMA",
+   "text": "Where is it?"
+  },
+  {
+   "who": "ARJUN",
+   "text": "Here. Cash. In the steel tiffin."
+  },
+  {
+   "who": "AMMA",
+   "text": "Arjun! The bank wants statements, not lunch."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Then a bigger tiffin. Larger proof."
+  },
+  {
+   "who": "AMMA",
+   "text": "The statement must be stamped by the bank."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Okay. I will ask the bank nicely."
+  },
+  {
+   "who": "AMMA",
+   "text": "Ask the bank. Not the tiffin."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Tiffin is very trustworthy, Amma."
+  },
+  {
+   "who": "AMMA",
+   "text": "Tiffin is not a bank. Eat your roti."
+  },
+  {
+   "who": "ARJUN",
+   "text": "Then the roti will be my proof."
+  },
+  {
+   "who": "AMMA",
+   "text": "Eat it. Then get the bank's statement."
+  }
+ ],
+ "laughs": [
+  [
+   "ARJUN",
+   "Ha ha ha ha ha!"
+  ],
+  [
+   "AMMA",
+   "Hehehe! Ha ha!"
+  ]
+ ]
+}

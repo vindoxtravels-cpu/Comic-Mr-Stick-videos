@@ -1,0 +1,196 @@
+{
+ "panel_top": "SPECIAL OFFER",
+ "panel_num": "100%",
+ "window": "SHARMA OVERSEAS",
+ "window_size": 20,
+ "poster": [
+  "*TERMS",
+  "AND",
+  "CONDITIONS",
+  "(TINY)"
+ ],
+ "desk": "CONSULTANCY",
+ "officer_shirt": [
+  104,
+  108,
+  118,
+  255
+ ],
+ "badge": "100%",
+ "labels": {
+  "OFFICER": "AGENT"
+ },
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "slug": "sharma_overseas",
+ "title": "Sharma Overseas",
+ "out": "Sharma_Overseas_Script13.mp4",
+ "third": "AMMA",
+ "voices": {
+  "OFFICER": {
+   "id": "N2lVS1w4EtoT3dr4eOWO",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.55,
+    "speed": 1.05
+   }
+  },
+  "AMMA": {
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.8,
+    "style": 0.6,
+    "speed": 1.12
+   }
+  },
+  "ARJUN": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 0.98
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "OFFICER",
+   "text": "Welcome to Sharma Overseas. One hundred percent guarantee.",
+   "pause": 0.4
+  },
+  {
+   "who": "AMMA",
+   "text": "Guarantee of what?",
+   "pause": 0.3
+  },
+  {
+   "who": "OFFICER",
+   "text": "Of everything. Except visa. Visa is the embassy's department.",
+   "pause": 0.5
+  },
+  {
+   "who": "AMMA",
+   "text": "Then what are we paying for?",
+   "pause": 0.4
+  },
+  {
+   "who": "OFFICER",
+   "text": "Tea. And hope.",
+   "pause": 0.5
+  },
+  {
+   "who": "ARJUN",
+   "text": "How much is the hope?",
+   "pause": 0.3
+  },
+  {
+   "who": "OFFICER",
+   "text": "Two lakh. Tea is complimentary.",
+   "pause": 0.5
+  },
+  {
+   "who": "AMMA",
+   "text": "Tea is complimentary? Then I will stay for tea.",
+   "pause": 0.4
+  },
+  {
+   "who": "OFFICER",
+   "text": "Madam, tea is complimentary after paying two lakh.",
+   "pause": 0.45
+  },
+  {
+   "who": "AMMA",
+   "text": "So the tea costs two lakh.",
+   "pause": 0.6
+  },
+  {
+   "who": "OFFICER",
+   "text": "...Premium tea.",
+   "pause": 0.8
+  },
+  {
+   "who": "ARJUN",
+   "text": "Amma, the official website is free.",
+   "pause": 0.4
+  },
+  {
+   "who": "OFFICER",
+   "text": "Free website has no tea.",
+   "pause": 0.5
+  },
+  {
+   "who": "AMMA",
+   "text": "Arjun, we are going home. Sharma ji's son uses the website.",
+   "pause": 0.5
+  },
+  {
+   "who": "OFFICER",
+   "text": "Madam! One cup of tea?",
+   "pause": 0.6
+  },
+  {
+   "who": "AMMA",
+   "text": "Okay. One cup.",
+   "pause": 0.6
+  }
+ ],
+ "laughs": [
+  [
+   "ARJUN",
+   "Ha ha ha ha ha!"
+  ],
+  [
+   "OFFICER",
+   "Hehehe! Ha ha ha!"
+  ],
+  [
+   "AMMA",
+   "Ha ha ha ha ha ha!"
+  ]
+ ],
+ "emph": [
+  "GUARANTEE",
+  "EXCEPT",
+  "TEA",
+  "HOPE",
+  "LAKH",
+  "COMPLIMENTARY",
+  "PREMIUM",
+  "FREE"
+ ],
+ "stamps": {
+  "10": [
+   "PREMIUM TEA",
+   "2 LAKH ONLY"
+  ],
+  "15": [
+   "NO GUARANTEE",
+   "CHECK OFFICIAL SITE"
+  ]
+ },
+ "off_point": [
+  2,
+  8
+ ],
+ "pose_by_line": {
+  "1": "gesture",
+  "3": "gesture2",
+  "7": "gesture",
+  "9": "shock",
+  "13": "point_left"
+ },
+ "shock_lines": [
+  9,
+  13
+ ],
+ "zoom_line": 12,
+ "sweat_line": 9,
+ "deadpan_from": 11,
+ "shrug_lines": [
+  5,
+  11
+ ]
+}

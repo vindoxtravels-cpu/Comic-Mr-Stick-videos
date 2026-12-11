@@ -1,0 +1,102 @@
+{
+ "slug": "metro_madness",
+ "model": "eleven_multilingual_v2",
+ "laugh_model": "eleven_v3",
+ "voices": {
+  "PRIYA": {
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.8,
+    "style": 0.6,
+    "speed": 1.1
+   }
+  },
+  "GUARD": {
+   "id": "onwK4e9ZLuTAKqWW03F9",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.96
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "GUARD",
+   "text": "Madam, mind the gap.",
+   "pause": 0.3
+  },
+  {
+   "who": "PRIYA",
+   "text": "Yes yes. Also mind my documents. Study visa today!",
+   "pause": 0.35
+  },
+  {
+   "who": "GUARD",
+   "text": "Why so many files, madam?",
+   "pause": 0.35
+  },
+  {
+   "who": "PRIYA",
+   "text": "Marksheets, photos, and my third standard drawing.",
+   "pause": 0.45
+  },
+  {
+   "who": "GUARD",
+   "text": "Third standard drawing?",
+   "pause": 0.5
+  },
+  {
+   "who": "PRIYA",
+   "text": "For extra curricular activities.",
+   "pause": 0.8
+  },
+  {
+   "who": "GUARD",
+   "text": "Madam. The officer wants the right documents. Not all the documents.",
+   "pause": 0.5
+  },
+  {
+   "who": "PRIYA",
+   "text": "How will I know which are right?",
+   "pause": 0.4
+  },
+  {
+   "who": "GUARD",
+   "text": "Even our metro has a route map. Your visa needs one too. V Visas.",
+   "pause": 0.55
+  },
+  {
+   "who": "PRIYA",
+   "text": "So next stop, visa approved?",
+   "pause": 0.5
+  },
+  {
+   "who": "GUARD",
+   "text": "No guarantee, madam. Only the right process.",
+   "pause": 0.7
+  },
+  {
+   "who": "PRIYA",
+   "text": "Okay. But why did my train just leave?",
+   "pause": 0.7
+  },
+  {
+   "who": "GUARD",
+   "text": "Madam, the gap was minded. You were not.",
+   "pause": 0.8
+  }
+ ],
+ "laughs": [
+  [
+   "PRIYA",
+   "Ha ha ha ha ha ha!"
+  ],
+  [
+   "GUARD",
+   "Hahaha! Ha ha ha!"
+  ]
+ ]
+}
